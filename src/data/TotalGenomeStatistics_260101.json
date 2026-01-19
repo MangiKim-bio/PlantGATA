@@ -1,0 +1,145 @@
+[
+    {
+        "Group": "Monocots",
+        "# of orders": 5,
+        "# of families": 7,
+        "# of genus": 27,
+        "# of species": 47,
+        "# of genomes": 219,
+        "# of proteins": 12090319,
+        "# of GATA TFs": 8058,
+        "# of GATA loci": 6585
+    },
+    {
+        "Group": "Eudicots",
+        "# of orders": 19,
+        "# of families": 35,
+        "# of genus": 76,
+        "# of species": 104,
+        "# of genomes": 131,
+        "# of proteins": 5792620,
+        "# of GATA TFs": 5463,
+        "# of GATA loci": 4255
+    },
+    {
+        "Group": "Magnoliids",
+        "# of orders": 1,
+        "# of families": 1,
+        "# of genus": 1,
+        "# of species": 1,
+        "# of genomes": 1,
+        "# of proteins": 27899,
+        "# of GATA TFs": 25,
+        "# of GATA loci": 25
+    },
+    {
+        "Group": "Basal angiosperm",
+        "# of orders": 2,
+        "# of families": 2,
+        "# of genus": 2,
+        "# of species": 2,
+        "# of genomes": 2,
+        "# of proteins": 70821,
+        "# of GATA TFs": 53,
+        "# of GATA loci": 40
+    },
+    {
+        "Group": "Gymnosperm",
+        "# of orders": 1,
+        "# of families": 1,
+        "# of genus": 1,
+        "# of species": 1,
+        "# of genomes": 1,
+        "# of proteins": 65809,
+        "# of GATA TFs": 50,
+        "# of GATA loci": 22
+    },
+    {
+        "Group": "Ferns",
+        "# of orders": 1,
+        "# of families": 1,
+        "# of genus": 1,
+        "# of species": 1,
+        "# of genomes": 1,
+        "# of proteins": 75253,
+        "# of GATA TFs": 26,
+        "# of GATA loci": 19
+    },
+    {
+        "Group": "Lycopodiophyta",
+        "# of orders": 1,
+        "# of families": 1,
+        "# of genus": 1,
+        "# of species": 1,
+        "# of genomes": 1,
+        "# of proteins": 22285,
+        "# of GATA TFs": 8,
+        "# of GATA loci": 8
+    },
+    {
+        "Group": "Bryophyta",
+        "# of orders": 3,
+        "# of families": 3,
+        "# of genus": 3,
+        "# of species": 4,
+        "# of genomes": 5,
+        "# of proteins": 260090,
+        "# of GATA TFs": 177,
+        "# of GATA loci": 61
+    },
+    {
+        "Group": "Marchantiophyta",
+        "# of orders": 1,
+        "# of families": 1,
+        "# of genus": 1,
+        "# of species": 1,
+        "# of genomes": 1,
+        "# of proteins": 24674,
+        "# of GATA TFs": 5,
+        "# of GATA loci": 5
+    },
+    {
+        "Group": "Streptophyta",
+        "# of orders": 1,
+        "# of families": 1,
+        "# of genus": 1,
+        "# of species": 1,
+        "# of genomes": 1,
+        "# of proteins": 35664,
+        "# of GATA TFs": 6,
+        "# of GATA loci": 6
+    },
+    {
+        "Group": "Chlorophyta",
+        "# of orders": 3,
+        "# of families": 7,
+        "# of genus": 7,
+        "# of species": 8,
+        "# of genomes": 8,
+        "# of proteins": 121105,
+        "# of GATA TFs": 83,
+        "# of GATA loci": 68
+    },
+    {
+        "Group": "Rhodophyta",
+        "# of orders": 2,
+        "# of families": 3,
+        "# of genus": 3,
+        "# of species": 3,
+        "# of genomes": 3,
+        "# of proteins": 25507,
+        "# of GATA TFs": 15,
+        "# of GATA loci": 15
+    },
+    {
+        "Group": "Total ",
+        "# of orders": 40,
+        "# of families": 63,
+        "# of genus": 124,
+        "# of species": 174,
+        "# of genomes": 374,
+        "# of proteins": 18612046,
+        "# of GATA TFs": 13969,
+        "# of GATA loci": 11109
+    }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "No.": 1,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGATA2",
+    "Class": "A",
+    "Biological Function": "Regulates BR-photomorphogenesis crosstalk controlling hypocotyl elongation, mediates feedback transcription regulation, undergoes COP1-mediated ubiquitination in dark",
+    "Manuscript": "Luo, X.-M. et al. Integration of light-and brassinosteroid-signaling pathways by a GATA transcription factor in Arabidopsis. Dev. cell 19, 872–883 (2010).",
+    "Years": 2010,
+    "Link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(10)00476-4"
+  },
+  {
+    "No.": 2,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGATA4",
+    "Class": "A",
+    "Biological Function": "Enhances photomorphogenic growth, improves nitrogen use efficiency, alters root morphology under ammonium treatment",
+    "Manuscript": "Shin, Ji Min, et al. \"The chimeric repressor for the GATA4 transcription factor improves tolerance to nitrogen deficiency in Arabidopsis.\" Plant Biotechnology 34.3 (2017): 151-158.",
+    "Years": 2017,
+    "Link": "https://www.jstage.jst.go.jp/article/plantbiotechnology/34/3/34_17.0727a/_article/-char/ja/"
+  },
+  {
+    "No.": 3,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGATA5",
+    "Class": "A",
+    "Biological Function": "Regulates xylem vessel differentiation via VND7",
+    "Manuscript": "Endo, Hitoshi, et al. \"Multiple classes of transcription factors regulate the expression of VASCULAR-RELATED NAC-DOMAIN7, a master switch of xylem vessel differentiation.\" Plant and Cell Physiology 56.2 (2015): 242-254.",
+    "Years": 2015,
+    "Link": "https://academic.oup.com/pcp/article-abstract/56/2/242/2755888"
+  },
+  {
+    "No.": 4,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGATA12",
+    "Class": "A",
+    "Biological Function": "Controls root meristem development, regulates xylem vessel differentiation via VND7, involved in dormancy via GA pathway, acts as pollen-specific regulator with BZR1",
+    "Manuscript": "Li, Yichao, et al. \"Identification of cis-regulatory sequences controlling pollen-specific expression of hydroxyproline-rich glycoprotein genes in Arabidopsis thaliana.\" Plants 9.12 (2020): 1751.",
+    "Years": 2020,
+    "Link": "https://www.mdpi.com/2223-7747/9/12/1751"
+  },
+  {
+    "No.": 5,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGATA8 (BME3)",
+    "Class": "A",
+    "Biological Function": "Controls seed dormancy and germination via GA biosynthesis during cold stratification, integrates auxin, BR, and blue-light signaling for seedling growth",
+    "Manuscript": "Liu, Po‐Pu, et al. \"The BME3 (Blue Micropylar End 3) GATA zinc finger transcription factor is a positive regulator of Arabidopsis seed germination.\" The Plant Journal 44.6 (2005): 960-971.",
+    "Years": 2005,
+    "Link": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-313X.2005.02588.x"
+  },
+  {
+    "No.": 6,
+    "Taxonomic Lineage": "Monocots; Poales; Poaceae; Oryza; Oryza sativa",
+    "Species": "Oryza sativa",
+    "Gene": "OsGATA7",
+    "Class": "A",
+    "Biological Function": "Regulates plant architecture traits (height, leaf inclination) and grain yield via BR-related pathways",
+    "Manuscript": "Zhang, Yan‐Jie, et al. \"OsGATA7 modulates brassinosteroids‐mediated growth regulation and influences architecture and grain shape.\" Plant Biotechnology Journal 16.7 (2018): 1261.",
+    "Years": 2018,
+    "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20183335664"
+  },
+  {
+    "No.": 7,
+    "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Solanum; Solanum lycopersicum",
+    "Species": "Solanum lycopersicum",
+    "Gene": "SlGATA17",
+    "Class": "A",
+    "Biological Function": "Enhances drought tolerance through upregulation of phenylpropanoid biosynthesis",
+    "Manuscript": "Zhao, Tingting, et al. \"Overexpression of SlGATA17 promotes drought tolerance in transgenic tomato plants by enhancing activation of the phenylpropanoid biosynthetic pathway.\" Frontiers in plant science 12 (2021): 634888.",
+    "Years": 2021,
+    "Link": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.634888/full"
+  },
+  {
+    "No.": 8,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtHAN, AtHANL1, AtHANL2",
+    "Class": "B",
+    "Biological Function": "Regulate shoot and floral organ boundaries, meristem size, and embryonic proembryo patterning; act as growth repressors at organ boundaries.",
+    "Manuscript": "Nawy, Tal, et al. \"The GATA factor HANABA TARANU is required to position the proembryo boundary in the early Arabidopsis embryo.\" Developmental cell 19.1 (2010): 103-113.",
+    "Years": 2010,
+    "Link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(10)00294-7"
+  },
+  {
+    "No.": 9,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGNC, AtGNL/CGA1",
+    "Class": "B",
+    "Biological Function": "Control greening, chloroplast development, leaf shape, petiole length, lateral shoot angle, flowering time, and phyllotaxy; regulate lateral root founder cell identity.",
+    "Manuscript": "Ranftl, Quirin L., et al. \"LLM-domain containing B-GATA factors control different aspects of cytokinin-regulated development in Arabidopsis thaliana.\" Plant physiology 170.4 (2016): 2295-2311.",
+    "Years": 2016,
+    "Link": "https://academic.oup.com/plphys/article/170/4/2295/6114394"
+  },
+  {
+    "No.": 10,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtGATA23",
+    "Class": "B",
+    "Biological Function": "Control initiation of lateral root founder cells downstream of auxin-responsive pathways.",
+    "Manuscript": "De Rybel, Bert, et al. \"A novel aux/IAA28 signaling cascade activates GATA23-dependent specification of lateral root founder cell identity.\" Current Biology 20.19 (2010): 1697-1706.",
+    "Years": 2010,
+    "Link": "https://www.cell.com/current-biology/fulltext/S0960-9822(10)01088-2?script=true&mobileUi=0"
+  },
+  {
+    "No.": 11,
+    "Taxonomic Lineage": "Monocots; Poales; Poaceae; Oryza; Oryza sativa",
+    "Species": "Oryza sativa",
+    "Gene": "OsGATA11 (CGA1), OsGATA15 (NL1)",
+    "Class": "B",
+    "Biological Function": "Regulate greening, chloroplast biogenesis, starch production, plant architecture, flowering time, panicle development, and upper internode formation.",
+    "Manuscript": "Hudson, Darryl, et al. \"Rice cytokinin GATA transcription Factor1 regulates chloroplast development and plant architecture.\" Plant physiology 162.1 (2013): 132-144.",
+    "Years": 2013,
+    "Link": "https://academic.oup.com/plphys/article/162/1/132/6110629"
+  },
+  {
+    "No.": 12,
+    "Taxonomic Lineage": "Eudicots; Malpighiales; Salicaceae; Populus; Populus trichocarpa",
+    "Species": "Poplar (Populus)",
+    "Gene": "PdGATA19/PdGNC",
+    "Class": "B",
+    "Biological Function": "Promote chlorophyll accumulation and photosynthesis; loss-of-function causes retarded growth and enhanced secondary xylem differentiation.",
+    "Manuscript": "An, Yi, et al. \"The GATA transcription factor GNC plays an important role in photosynthesis and growth in poplar.\" Journal of experimental botany 71.6 (2020): 1969-1984.",
+    "Years": 2020,
+    "Link": "https://academic.oup.com/jxb/article/71/6/1969/5686175"
+  },
+  {
+    "No.": 13,
+    "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Petunia",
+    "Species": "Petunia hybrida",
+    "Gene": "PhGATA19",
+    "Class": "B",
+    "Biological Function": "Influence petal fusion in sympetalous flowers.",
+    "Manuscript": "Preston, Jill C., et al. \"Implications of region‐specific gene expression for development of the partially fused petunia corolla.\" The Plant Journal 100.1 (2019): 158-175.",
+    "Years": 2019,
+    "Link": "https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.14436"
+  },
+  {
+    "No.": 14,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis; Arabidopsis thaliana",
+    "Species": "Arabidopsis thaliana",
+    "Gene": "AtZIM",
+    "Class": "C",
+    "Biological Function": "Overexpression leads to elongated hypocotyls and petioles in seedlings.",
+    "Manuscript": "Nishii, Akiko, et al. \"Characterization of a novel gene encoding a putative single zinc-finger protein, ZIM, expressed during the reproductive phase in Arabidopsis thaliana.\" Bioscience, biotechnology, and biochemistry 64.7 (2000): 1402-1409.",
+    "Years": 2000,
+    "Link": "https://www.jstage.jst.go.jp/article/bbb/64/7/64_7_1402/_article/-char/ja/"
+  },
+  {
+    "No.": 15,
+    "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Brassica; Brassica napus",
+    "Species": "Brassica napus",
+    "Gene": "BnA5.ZML",
+    "Class": "C",
+    "Biological Function": "Mutant shows reduced self-incompatibility, suggesting a role in reproductive development.",
+    "Manuscript": "Duan, Zhiqiang, et al. \"The Brassica napus GATA transcription factor BnA5. ZML1 is a stigma compatibility factor.\" Journal of Integrative Plant Biology 62.8 (2020): 1112-1131.",
+    "Years": 2020,
+    "Link": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jipb.12916"
+  },
+  {
+    "No.": 16,
+    "Taxonomic Lineage": "Monocots; Poales; Poaceae",
+    "Species": "Grasses (various species)",
+    "Gene": "C-GATAs lacking CCT motif",
+    "Class": "C",
+    "Biological Function": "Contain FAR1/FHY3 domain for signaling environmental light cues.",
+    "Manuscript": "Wang, Hai, and Haiyang Wang. \"Multifaceted roles of FHY3 and FAR1 in light signaling and beyond.\" Trends in plant science 20.7 (2015): 453-461.",
+    "Years": 2015,
+    "Link": "https://www.cell.com/trends/plant-science/abstract/S1360-1385(15)00087-4"
+  }
+]

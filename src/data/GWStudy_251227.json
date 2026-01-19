@@ -1,0 +1,587 @@
+[
+    {
+        "No.": 1,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Asterales; Campanulaceae; Platycodon",
+        "Genome": "Platycodon grandiflorum",
+        "Manuscript": "Ren, Weichao, et al. \"Genome-wide identification, evolution, and characterization of GATA gene family and GATA gene expression analysis post-MeJA treatment in Platycodon grandiflorum.\" Journal of Plant Growth Regulation 44.1 (2025): 155-167.",
+        "Years": 2025,
+        "Link": "https://link.springer.com/article/10.1007/s00344-024-11468-8"
+    },
+    {
+        "No.": 2,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Caryophyllales; Amaranthaceae; Amaranthus",
+        "Genome": "Amaranthus hypochondriacus",
+        "Manuscript": "Vu, Xuan Duong, et al. \"Bioinformatics study of GATA family in Amaranthus hypochondriacus: Identification, Characterization, and Expression Profiles: Investigation of the GATA family in grain amaranth at the genome-wide scale.\" Journal of Tropical Life Science 15.1 (2025): 69-80.",
+        "Years": 2025,
+        "Link": "https://jtrolis.ub.ac.id/index.php/jtrolis/article/view/3500"
+    },
+    {
+        "No.": 3,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Rosales; Rosaceae; Cerasus",
+        "Genome": "Cerasus humilis",
+        "Manuscript": "Pan, Meitong, et al. \"Genome-wide identification, phylogenetic and expression pattern analysis of GATA gene family in Cerasus humilis.\" Frontiers in Plant Science 16 (2025): 1596930.",
+        "Years": 2025,
+        "Link": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1596930/full"
+    },
+    {
+        "No.": 4,
+        "Types": "Genus level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Convolvulaceae; Ipomoea",
+        "Genome": "Ipomoea",
+        "Manuscript": "Si, Zengzhi, et al. \"Comparative analysis of the GATA transcription factors in seven Ipomoea species.\" Frontiers in Plant Science 16 (2025): 1714791.",
+        "Years": 2025,
+        "Link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12672914/"
+    },
+    {
+        "No.": 5,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Convolvulaceae; Ipomoea",
+        "Genome": "Ipomoea batatas",
+        "Manuscript": "Wang, Chong, et al. \"Genome-wide identification of GATA family genes in sweet potato (Ipomoea batatas L.) and its expression pattern under abiotic stress.\" Frontiers in Genetics 16 (2025): 1635749.",
+        "Years": 2025,
+        "Link": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2025.1635749/full"
+    },
+    {
+        "No.": 6,
+        "Types": "Genus level",
+        "Taxonomic Lineage": "Monocots; Acorales; Acoraceae; Acorus",
+        "Genome": "Acorus",
+        "Manuscript": "Ma, Liang, et al. \"Genome-Wide Identification of GATA Transcription Factors in Acorus and Expression Patterns Under Abiotic Stress.\" Horticulturae 11.4 (2025): 410.",
+        "Years": 2025,
+        "Link": "https://www.mdpi.com/2311-7524/11/4/410"
+    },
+    {
+        "No.": 7,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Asparagales; Amaryllidaceae; Allium",
+        "Genome": "Allium cepa",
+        "Manuscript": "Bose, Chirasmita, et al. \"Identification and analysis of the GATA gene family in onion (Allium cepa L.) in response to chromium and salt stress.\" BMC genomics 26.1 (2025): 1-15.",
+        "Years": 2025,
+        "Link": "https://link.springer.com/article/10.1186/s12864-025-11251-3"
+    },
+    {
+        "No.": 8,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Asparagales; Orchidaceae; Dendrobium",
+        "Genome": "Dendrobium chrysotoxum",
+        "Manuscript": "WANG, Lin, Yingying SHI, and Guang’an WANG. \"Identification of the GATA Gene Family in Dendrobium chrysotoxum and its Functional Analysis under Salt Stress.\" Journal of Henan Agricultural Sciences 54.9 (2025): 72.",
+        "Years": 2025,
+        "Link": "https://www.hnnykx.org.cn/EN/abstract/abstract9817.shtml"
+    },
+    {
+        "No.": 9,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Asparagales; Orchidaceae; Dendrobium",
+        "Genome": "Dendrobium officinale",
+        "Manuscript": "Xu, Zhangting, et al. \"Genome-Wide Identification and Analysis of GATA Gene Family in Dendrobium officinale Under Methyl Jasmonate and Salt Stress.\" Plants 14.11 (2025): 1576.",
+        "Years": 2025,
+        "Link": "https://www.mdpi.com/2223-7747/14/11/1576"
+    },
+    {
+        "No.": 10,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Avena",
+        "Genome": "Avena sativa",
+        "Manuscript": "Bokolia, Muskan, et al. \"Genome-wide identification and characterization of GATA transcription factors in Avena sativa L. and expression profiling under salinity stress.\" Journal of Applied Genetics (2025): 1-20.",
+        "Years": 2025,
+        "Link": "https://link.springer.com/article/10.1007/s13353-025-01007-w"
+    },
+    {
+        "No.": 11,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Hordeum",
+        "Genome": "Hordeum vulgare",
+        "Manuscript": "Zhao, Yan, et al. \"Genome-wide identification and expression analysis of the HvGATA gene family under abiotic stresses in barley (Hordeum vulgare L.).\" BMC genomics 26.1 (2025): 637.",
+        "Years": 2025,
+        "Link": "https://link.springer.com/article/10.1186/s12864-025-11834-0"
+    },
+    {
+        "No.": 12,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Zea",
+        "Genome": "Zea mays",
+        "Manuscript": "Zhao, Fangfang, et al. \"Pan-Genome-Wide Investigation and Expression Analysis of GATA Gene Family in Maize.\" Plants 14.11 (2025): 1693.",
+        "Years": 2025,
+        "Link": "https://www.mdpi.com/2223-7747/14/11/1693"
+    },
+    {
+        "No.": 13,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Gymnosperm; Pinales; Pinaceae; Pinus",
+        "Genome": "Pinus koraiensis",
+        "Manuscript": "Zhang, Yue, Caihong Zhao, and Ling Yang. \"Genome-wide identification and characterization of GATA gene family involved in ovule development of Korean pine (Pinus koraiensis).\" BMC Plant Biology (2025).",
+        "Years": 2025,
+        "Link": "https://link.springer.com/article/10.1186/s12870-025-07875-y"
+    },
+    {
+        "No.": 14,
+        "Types": "Plant level",
+        "Taxonomic Lineage": "Plants",
+        "Genome": "Plants",
+        "Manuscript": "Kim, Mangi. \"Comparative analysis of amino acid sequence level in plant GATA transcription factors.\" Scientific Reports 14.1 (2024): 29786.",
+        "Years": 2024,
+        "Link": "https://www.nature.com/articles/s41598-024-81159-7"
+    },
+    {
+        "No.": 15,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Apiales; Araliaceae; Panax",
+        "Genome": "Panax ginseng",
+        "Manuscript": "Liang, Hao, et al. \"Genome-Wide Prediction and Expression Characterization of the GATA Gene Family under Nitrogen and Phosphate Deficiency in Panax ginseng.\" Horticulturae 10.3 (2024): 282.",
+        "Years": 2024,
+        "Link": "https://www.mdpi.com/2311-7524/10/3/282"
+    },
+    {
+        "No.": 16,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Caryophyllales; Amaranthaceae; Chenopodium",
+        "Genome": "Chenopodium quinoa",
+        "Manuscript": "Le, Thi Man, et al. \"Genome-Wide Analysis of GATA Transcription Factor Family in Quinoa (Chenopodium quinoa): Identification, Characterization, and Expression Profiles: Genome Survey of the GATA Transcription Factor in Quinoa.\" Journal of Tropical Life Science 14.2 (2024): 217-228.",
+        "Years": 2024,
+        "Link": "https://jtrolis.ub.ac.id/index.php/jtrolis/article/view/3040"
+    },
+    {
+        "No.": 17,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Cucurbitales; Cucurbitaceae; Cucumis",
+        "Genome": "Cucumis melo",
+        "Manuscript": "Zheng, Ling, Lin Tang, and Jinbo Li. \"Genome-wide identification of the GATA gene family in melon (Cucumis melo) and analysis of their expression characteristics under biotic and abiotic stresses.\" Frontiers in Plant Science 15 (2024): 1462924.",
+        "Years": 2024,
+        "Link": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1462924/full"
+    },
+    {
+        "No.": 18,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Fabales; Fabaceae; Phaseolus",
+        "Genome": "Phaseolus vulgaris",
+        "Manuscript": "Abdulla, Mohamed Farah, et al. \"GATA transcription factor in common bean: A comprehensive genome-wide functional characterization, identification, and abiotic stress response evaluation.\" Plant Molecular Biology 114.3 (2024): 43.",
+        "Years": 2024,
+        "Link": "https://link.springer.com/article/10.1007/s11103-024-01443-y"
+    },
+    {
+        "No.": 19,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Gentianales; Rubiaceae; Uncaria",
+        "Genome": "Uncaria rhynchophylla",
+        "Manuscript": "Shao, Yingying, et al. \"Genome-wide identification of GATA transcription factor family and the effect of different light quality on the accumulation of terpenoid indole alkaloids in Uncaria rhynchophylla.\" Plant Molecular Biology 114.1 (2024): 15.",
+        "Years": 2024,
+        "Link": "https://link.springer.com/article/10.1007/s11103-023-01400-1"
+    },
+    {
+        "No.": 20,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Malpighiales; Euphorbiaceae; Manihot",
+        "Genome": "Manihot esculenta",
+        "Manuscript": "Tien, T. V., et al. \"GENOME-WIDE IDENTIFICATION AND CHARACTERIZATION OF THE GATA TRANSCRIPTION FACTOR FAMILY SUGGESTS FUNCTIONAL EXPRESSION PATTERN AGAINST VARIOUS ENVIRONMENTAL CONDITIONS IN CASSAVA (Manihot esculenta).\" JAPS: Journal of Animal & Plant Sciences 34.2 (2024).",
+        "Years": 2024,
+        "Link": "https://www.researchgate.net/publication/377810745_GENOME-WIDE_IDENTIFICATION_AND_CHARACTERIZATION_OF_THE_GATA_TRANSCRIPTION_FACTOR_FAMILY_SUGGESTS_FUNCTIONAL_EXPRESSION_PATTERN_AGAINST_VARIOUS_ENVIRONMENTAL_CONDITIONS_IN_CASSAVA_Manihot_esculenta"
+    },
+    {
+        "No.": 21,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Sapindales; Rutaceae; Citrus",
+        "Genome": "Citrus sinensis",
+        "Manuscript": "Fan, Jie, et al. \"Genome-wide identification and characterization of the sweet orange (Citrus sinensis) GATA family reveals a role for CsGATA12 as a regulator of citrus bacterial canker resistance.\" International Journal of Molecular Sciences 25.5 (2024): 2924.",
+        "Years": 2024,
+        "Link": "https://www.mdpi.com/1422-0067/25/5/2924"
+    },
+    {
+        "No.": 22,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Sapindales; Sapindaceae; Dimocarpus",
+        "Genome": "Dimocarpus longan",
+        "Manuscript": "Zheng, Kehui, et al. \"Genome-Wide identification and expression analysis of GATA family genes in Dimocarpus longan Lour.\" International Journal of Molecular Sciences 25.2 (2024): 731.",
+        "Years": 2024,
+        "Link": "https://www.mdpi.com/1422-0067/25/2/731"
+    },
+    {
+        "No.": 23,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Solanum",
+        "Genome": "Solanum tuberosum",
+        "Manuscript": "Zhang, Xia, et al. \"Genome-wide identification of GATA transcription factors in tetraploid potato and expression analysis in differently colored potato flesh.\" Frontiers in Plant Science 15 (2024): 1330559.",
+        "Years": 2024,
+        "Link": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1330559/full"
+    },
+    {
+        "No.": 24,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Solanum",
+        "Genome": "Solanum tuberosum",
+        "Manuscript": "Aksoy, Emre, et al. \"Genome-wide characterization and expression analysis of GATA transcription factors under combination of light wavelengths and drought stress in potato.\" Plant Direct 8.4 (2024): e569.",
+        "Years": 2024,
+        "Link": "https://onlinelibrary.wiley.com/doi/full/10.1002/pld3.569"
+    },
+    {
+        "No.": 25,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Solanum",
+        "Genome": "Solanum tuberosum",
+        "Manuscript": "Zhu, Xi, et al. \"Genome-wide identification of GATA family genes in potato and characterization of StGATA12 in response to salinity and osmotic stress.\" International Journal of Molecular Sciences 25.22 (2024): 12423.",
+        "Years": 2024,
+        "Link": "https://www.mdpi.com/1422-0067/25/22/12423"
+    },
+    {
+        "No.": 26,
+        "Types": "Family level",
+        "Taxonomic Lineage": "Monocots; Asparagales; Orchidaceae",
+        "Genome": "Orchidaceae",
+        "Manuscript": "Zheng, Qinyao, et al. \"Genome-wide identification and expression pattern analysis of GATA gene family in Orchidaceae.\" Genes 15.7 (2024): 915.",
+        "Years": 2024,
+        "Link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11276399/"
+    },
+    {
+        "No.": 27,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Chlorophyta; Chlamydomonadales; Chlamydomonadaceae; Chlamydomonas",
+        "Genome": "Chlamydomonas reinhardtii",
+        "Manuscript": "Virolainen, Pavel A., and Elena M. Chekunova. \"GATA family transcription factors in alga Chlamydomonas reinhardtii.\" Current Genetics 70.1 (2024): 1.",
+        "Years": 2024,
+        "Link": "https://link.springer.com/article/10.1007/s00294-024-01280-y"
+    },
+    {
+        "No.": 28,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Fabales; Fabaceae; Arachis",
+        "Genome": "Arachis hypogaea",
+        "Manuscript": "Li, Xiujie, et al. \"Genome-Wide Identification and Expression Analysis of GATA Gene Family under Different Nitrogen Levels in Arachis hypogaea L.\" Agronomy 13.1 (2023): 215.",
+        "Years": 2023,
+        "Link": "https://www.mdpi.com/2073-4395/13/1/215"
+    },
+    {
+        "No.": 29,
+        "Types": "Family level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae",
+        "Genome": "Solanaceae",
+        "Manuscript": "Zhang, Fengfeng, et al. \"Comparative analysis of the gata transcription factors in five solanaceae species and their responses to salt stress in wolfberry (lycium barbarum l.).\" Genes 14.10 (2023): 1943.",
+        "Years": 2023,
+        "Link": "https://www.mdpi.com/2073-4425/14/10/1943"
+    },
+    {
+        "No.": 30,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Vitales; Vitaceae; Vitis",
+        "Genome": "Vitis vinifera",
+        "Manuscript": "Zhang, Xiuming, et al. \"Analysis of GATA transcription factors and their expression patterns under abiotic stress in grapevine (Vitis vinifera L.).\" BMC Plant Biology 23.1 (2023): 611.",
+        "Years": 2023,
+        "Link": "https://link.springer.com/article/10.1186/s12870-023-04604-1"
+    },
+    {
+        "No.": 31,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Sorghum",
+        "Genome": "Sorghum bicolor",
+        "Manuscript": "Genome-wide identification, evolution and expression pattern analysis of the GATA gene family in Sorghum bicolor",
+        "Years": 2023,
+        "Link": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1163357/full"
+    },
+    {
+        "No.": 32,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Magnoliids; Laurales; Lauraceae; Phoebe",
+        "Genome": "Phoebe bournei",
+        "Manuscript": "Yin, Ziyuan, et al. \"Genome-wide identification of GATA family genes in Phoebe bournei and their transcriptional analysis under abiotic stresses.\" International journal of molecular sciences 24.12 (2023): 10342.",
+        "Years": 2023,
+        "Link": "https://www.mdpi.com/1422-0067/24/12/10342"
+    },
+    {
+        "No.": 33,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Magnoliids; Magnoliales; Magnoliaceae; liriodendron",
+        "Genome": "liriodendron chinense",
+        "Manuscript": "Hwarari, Delight, et al. \"Systematic characterization of GATA transcription factors in liriodendron chinense and functional validation in abiotic stresses.\" Plants 12.12 (2023): 2349.",
+        "Years": 2023,
+        "Link": "https://www.mdpi.com/2223-7747/12/12/2349"
+    },
+    {
+        "No.": 34,
+        "Types": "Plant level",
+        "Taxonomic Lineage": "Plants",
+        "Genome": "Plants",
+        "Manuscript": "Schwechheimer, Claus, Peter Michael Schröder, and Crysten E. Blaby-Haas. \"Plant GATA factors: their biology, phylogeny, and phylogenomics.\" Annual review of plant biology 73.1 (2022): 123-148.",
+        "Years": 2022,
+        "Link": "https://www.annualreviews.org/content/journals/10.1146/annurev-arplant-072221-092913"
+    },
+    {
+        "No.": 35,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Caryophyllales; Polygonaceae; Fagopyrum",
+        "Genome": "Fagopyrum tataricum",
+        "Manuscript": "Yao, Xin, et al. \"Genome-wide identification, evolution, and expression pattern analysis of the GATA gene family in tartary buckwheat (Fagopyrum tataricum).\" International journal of molecular sciences 23.20 (2022): 12434.",
+        "Years": 2022,
+        "Link": "https://www.mdpi.com/1422-0067/23/20/12434"
+    },
+    {
+        "No.": 36,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Fagales; Myricaceae; Myrica",
+        "Genome": "Myrica rubra",
+        "Manuscript": "Yi, Yu-chong, et al. \"Genome-wide identification, functional and evolutionary analysis of GATA transcription factor family in Myrica rubra.\" (2022): 644-653.",
+        "Years": 2022,
+        "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20230270331"
+    },
+    {
+        "No.": 37,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Gentianales; Rubiaceae; Ophiorrhiza",
+        "Genome": "Ophiorrhiza pumila",
+        "Manuscript": "Shi, Min, et al. \"Genome-wide survey of the GATA gene family in camptothecin-producing plant Ophiorrhiza pumila.\" BMC genomics 23.1 (2022): 256.",
+        "Years": 2022,
+        "Link": "https://link.springer.com/article/10.1186/s12864-022-08484-x"
+    },
+    {
+        "No.": 38,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Lamiales; Lamiaceae; Salvia",
+        "Genome": "Salvia miltiorrhiza",
+        "Manuscript": "Li, Haiyan, et al. \"Genome-wide characterization and expression analysis of GATA transcription factors in response to methyl jasmonate in Salvia miltiorrhiza.\" Genes 13.5 (2022): 822.",
+        "Years": 2022,
+        "Link": "https://www.mdpi.com/2073-4425/13/5/822"
+    },
+    {
+        "No.": 39,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Myrtales; Myrtaceae; Eucalyptus",
+        "Genome": "Eucalyptus urophylla",
+        "Manuscript": "Du, Kang, et al. \"Genome-wide identification of the Eucalyptus urophylla GATA gene family and its diverse roles in chlorophyll biosynthesis.\" International Journal of Molecular Sciences 23.9 (2022): 5251.",
+        "Years": 2022,
+        "Link": "https://www.mdpi.com/1422-0067/23/9/5251"
+    },
+    {
+        "No.": 40,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Rosales; Moraceae; Morus",
+        "Genome": "Morus notabilis",
+        "Manuscript": "Liu, Ji-Ang, et al. \"Genome-wide identification and analysis of mulberry (Morus notabilis) GATA gene gamily.\" (2022): 2724-2731.",
+        "Years": 2022,
+        "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20230140220"
+    },
+    {
+        "No.": 41,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Solanum",
+        "Genome": "Solanum tuberosum",
+        "Manuscript": "Yu, Ruimin, et al. \"Genome-wide identification of the GATA gene family in potato (Solanum tuberosum L.) and expression analysis.\" Journal of Plant Biochemistry and Biotechnology 31.1 (2022): 37-48.",
+        "Years": 2022,
+        "Link": "https://link.springer.com/article/10.1007/s13562-021-00652-6"
+    },
+    {
+        "No.": 42,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Setaria",
+        "Genome": "Setaria italica",
+        "Manuscript": "Lai, Dili, et al. \"Genome-wide identification, phylogenetic and expression pattern analysis of GATA family genes in foxtail millet (Setaria italica).\" BMC genomics 23.1 (2022): 549.",
+        "Years": 2022,
+        "Link": "https://link.springer.com/article/10.1186/s12864-022-08786-0"
+    },
+    {
+        "No.": 43,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Triticum",
+        "Genome": "Triticum aestivum",
+        "Manuscript": "Feng, Xue, et al. \"Genome-wide identification and characterization of GATA family genes in wheat.\" BMC plant biology 22.1 (2022): 372.",
+        "Years": 2022,
+        "Link": "https://link.springer.com/article/10.1186/s12870-022-03733-3"
+    },
+    {
+        "No.": 44,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Triticum",
+        "Genome": "Triticum aestivum",
+        "Manuscript": "Du, Xuan, et al. \"Genome-wide analysis of wheat GATA transcription factor genes reveals their molecular evolutionary characteristics and involvement in salt and drought tolerance.\" International journal of molecular sciences 24.1 (2022): 27.",
+        "Years": 2022,
+        "Link": "https://www.mdpi.com/1422-0067/24/1/27"
+    },
+    {
+        "No.": 45,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis",
+        "Genome": "Arabidopsis thaliana",
+        "Manuscript": "Kim, Mangi, Hong Xi, and Jongsun Park. \"Genome-wide comparative analyses of GATA transcription factors among 19 Arabidopsis ecotype genomes: Intraspecific characteristics of GATA transcription factors.\" PloS one 16.5 (2021): e0252181.",
+        "Years": 2021,
+        "Link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252181"
+    },
+    {
+        "No.": 46,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Cucurbitales; Cucurbitaceae; Cucumis",
+        "Genome": "Cucumis sativus",
+        "Manuscript": "Zhang, Kaijing, et al. \"Genome-wide identification, phylogenetic and expression pattern analysis of GATA family genes in cucumber (Cucumis sativus L.).\" Plants 10.8 (2021): 1626.",
+        "Years": 2021,
+        "Link": "https://www.mdpi.com/2223-7747/10/8/1626"
+    },
+    {
+        "No.": 47,
+        "Types": "Genus level",
+        "Taxonomic Lineage": "Eudicots; Malpighiales; Salicaceae; Populus",
+        "Genome": "Populus",
+        "Manuscript": "Kim, Mangi, et al. \"Genome-wide comparative analyses of GATA transcription factors among seven Populus genomes.\" Scientific reports 11.1 (2021): 16578.",
+        "Years": 2021,
+        "Link": "https://www.nature.com/articles/s41598-021-95940-5"
+    },
+    {
+        "No.": 48,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Malpighiales; Salicaceae; Populus",
+        "Genome": "Populus trichocarpa",
+        "Manuscript": "Ren, Meng-Xuan, et al. \"Genome-wide identification and expression analysis GATA family of Populus trichocarpa.\" (2021): 107-118.",
+        "Years": 2021,
+        "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20210251038"
+    },
+    {
+        "No.": 49,
+        "Types": "Family level",
+        "Taxonomic Lineage": "Eudicots; Rosales; Rosaceae",
+        "Genome": "Rosaceae",
+        "Manuscript": "Manzoor, Muhammad Aamir, et al. \"Comprehensive comparative analysis of the GATA transcription factors in four Rosaceae species and phytohormonal response in Chinese pear (Pyrus bretschneideri) fruit.\" International journal of molecular sciences 22.22 (2021): 12492.",
+        "Years": 2021,
+        "Link": "https://www.mdpi.com/1422-0067/22/22/12492"
+    },
+    {
+        "No.": 50,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Capsicum",
+        "Genome": "Capsicum annuum",
+        "Manuscript": "Yu, Chuying, et al. \"Genome-wide identification and function characterization of GATA transcription factors during development and in response to abiotic stresses and hormone treatments in pepper.\" Journal of applied genetics 62.2 (2021): 265-280.",
+        "Years": 2021,
+        "Link": "https://link.springer.com/article/10.1007/s13353-021-00618-3"
+    },
+    {
+        "No.": 51,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Brachypodium",
+        "Genome": "Brachypodium distachyon",
+        "Manuscript": "Peng, Weiye, et al. \"Genome-wide characterization, evolution, and expression profile analysis of GATA transcription factors in Brachypodium distachyon.\" International journal of molecular sciences 22.4 (2021): 2026.",
+        "Years": 2021,
+        "Link": "https://www.mdpi.com/1422-0067/22/4/2026"
+    },
+    {
+        "No.": 52,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Dichanthelium",
+        "Genome": "Dichanthelium oligosanthes",
+        "Manuscript": "Nanda, Satyabrata, et al. \"Genome-wide identification of the GATA transcription factor family in Dichanthelium oligosanthes.\" (2021): 407-416.",
+        "Years": 2021,
+        "Link": "https://jebas.org/ojs/index.php/jebas/article/view/43/43"
+    },
+    {
+        "No.": 53,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Brassica",
+        "Genome": "Brassica napus",
+        "Manuscript": "Zhu, Weizhuo, et al. \"Genome-wide identification, phylogenetic and expression pattern analysis of GATA family genes in Brassica napus.\" BMC plant biology 20.1 (2020): 543.",
+        "Years": 2020,
+        "Link": "https://link.springer.com/article/10.1186/s12870-020-02752-2"
+    },
+    {
+        "No.": 54,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Cucurbitales; Cucurbitaceae; Cucumis",
+        "Genome": "Cucumis sativus",
+        "Manuscript": "Zhang, K., et al. \"Genome-wide identification of.\" Phylogenetic and Expression Pattern Analysis of GATA Family Genes in Cucumber (2020).",
+        "Years": 2020,
+        "Link": "https://www.mdpi.com/2223-7747/10/8/1626"
+    },
+    {
+        "No.": 55,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Zea",
+        "Genome": "Zea mays",
+        "Manuscript": "Jiang, Long, et al. \"Identification, phylogenetic evolution and expression analysis of GATA transcription factor family in maize (Zea mays).\" (2020): 637-643.",
+        "Years": 2020,
+        "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20203268859"
+    },
+    {
+        "No.": 56,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Zea",
+        "Genome": "Zea mays",
+        "Manuscript": "WANG, Yanzhao, et al. \"Genome-Wide Identification of Maize GATA Gene Family and Expression Analysis under Heat Stress.\" Journal of Henan Agricultural Sciences 49.11 (2020): 19.",
+        "Years": 2020,
+        "Link": "https://www.hnnykx.org.cn/EN/10.15933/j.cnki.1004-3268.2020.11.003"
+    },
+    {
+        "No.": 57,
+        "Types": "Genus level",
+        "Taxonomic Lineage": "Eudicots; Malvales; Malvaceae; Gossypium",
+        "Genome": "Gossypium",
+        "Manuscript": "Zhang, Zhen, et al. \"Genome-wide identification and analysis of the evolution and expression patterns of the GATA transcription factors in three species of Gossypium genus.\" Gene 680 (2019): 72-83.",
+        "Years": 2019,
+        "Link": "https://www.sciencedirect.com/science/article/abs/pii/S0378111918310035"
+    },
+    {
+        "No.": 58,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Sapindales; Rutaceae; breast",
+        "Genome": "breast carcinoma",
+        "Manuscript": "Yu, Shan, et al. \"Comprehensive analysis of the GATA transcription factor gene family in breast carcinoma using gene microarrays, online databases and integrated bioinformatics.\" Scientific reports 9.1 (2019): 4467.",
+        "Years": 2019,
+        "Link": "https://www.nature.com/articles/s41598-019-40811-3"
+    },
+    {
+        "No.": 59,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Phyllostachys",
+        "Genome": "Phyllostachys edulis",
+        "Manuscript": "Wang, Taotao, et al. \"Genome-wide characterization and gene expression analyses of GATA transcription factors in Moso bamboo (Phyllostachys edulis).\" International journal of molecular sciences 21.1 (2019): 14.",
+        "Years": 2019,
+        "Link": "https://www.mdpi.com/1422-0067/21/1/14"
+    },
+    {
+        "No.": 60,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Solanales; Solanaceae; Solanum",
+        "Genome": "Solanum lycopersicum",
+        "Manuscript": "Yuan Qi, Yuan Qi, et al. \"A genome-wide analysis of GATA transcription factor family in tomato and analysis of expression patterns.\" (2018): 1274-1282.",
+        "Years": 2018,
+        "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20193359284"
+    },
+    {
+        "No.": 61,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Vitales; Vitaceae; Vitis",
+        "Genome": "Vitis vinifera",
+        "Manuscript": "Zhang, Zhan, et al. \"Characterization of the GATA gene family in Vitis vinifera: genome-wide analysis, expression profiles, and involvement in light and phytohormone response.\" Genome 61.10 (2018): 713-723.",
+        "Years": 2018,
+        "Link": "https://cdnsciencepub.com/doi/abs/10.1139/gen-2018-0042"
+    },
+    {
+        "No.": 62,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Rosales; Rosaceae; Malus",
+        "Genome": "Malus domestica",
+        "Manuscript": "Chen, Hongfei, et al. \"Genome-wide identification, evolution, and expression analysis of GATA transcription factors in apple (Malus× domestica Borkh.).\" Gene 627 (2017): 460-472.",
+        "Years": 2017,
+        "Link": "https://www.sciencedirect.com/science/article/abs/pii/S0378111917304997"
+    },
+    {
+        "No.": 63,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Fabales; Fabaceae; Glycine",
+        "Genome": "Glycine max",
+        "Manuscript": "Zhang, Chanjuan, et al. \"Genome-wide survey of the soybean GATA transcription factor gene family and expression analysis under low nitrogen stress.\" PloS one 10.4 (2015): e0125174.",
+        "Years": 2015,
+        "Link": "https://www.cabidigitallibrary.org/doi/full/10.5555/20153223631"
+    },
+    {
+        "No.": 64,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Eudicots; Brassicales; Brassicaceae; Arabidopsis",
+        "Genome": "Arabidopsis thaliana",
+        "Manuscript": "Reyes, José C., M. Isabel Muro-Pastor, and Francisco J. Florencio. \"The GATA family of transcription factors in Arabidopsis and rice.\" Plant physiology 134.4 (2004): 1718-1732.",
+        "Years": 2004,
+        "Link": "https://academic.oup.com/plphys/article-abstract/134/4/1718/6112362"
+    },
+    {
+        "No.": 65,
+        "Types": "Species level",
+        "Taxonomic Lineage": "Monocots; Poales; Poaceae; Oryza",
+        "Genome": "Oryza sativa",
+        "Manuscript": "Reyes, José C., M. Isabel Muro-Pastor, and Francisco J. Florencio. \"The GATA family of transcription factors in Arabidopsis and rice.\" Plant physiology 134.4 (2004): 1718-1732.",
+        "Years": 2004,
+        "Link": "https://academic.oup.com/plphys/article-abstract/134/4/1718/6112362"
+    }
+]

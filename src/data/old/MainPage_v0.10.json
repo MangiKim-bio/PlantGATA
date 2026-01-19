@@ -1,0 +1,4318 @@
+{
+"Table S1":[
+ {
+  "no": 1,
+  "group": "Eudicots",
+  "order": "Apiales",
+  "family": "Apiaceae",
+  "species": "Daucus carota",
+  "NumberOfGATA": 76
+ },
+ {
+  "no": 2,
+  "group": "Eudicots",
+  "order": "Apiales",
+  "family": "Apiaceae",
+  "species": "Daucus carota subsp. sativus",
+  "NumberOfGATA": 23
+ },
+ {
+  "no": 3,
+  "group": "Eudicots",
+  "order": "Asterales",
+  "family": "Asteraceae",
+  "species": "Cynara cardunculus",
+  "NumberOfGATA": 63
+ },
+ {
+  "no": 4,
+  "group": "Eudicots",
+  "order": "Asterales",
+  "family": "Asteraceae",
+  "species": "Helianthus annuus",
+  "NumberOfGATA": 93
+ },
+ {
+  "no": 5,
+  "group": "Eudicots",
+  "order": "Asterales",
+  "family": "Asteraceae",
+  "species": "Lactuca sativa",
+  "NumberOfGATA": 99
+ },
+ {
+  "no": 6,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Arabidopsis halleri",
+  "NumberOfGATA": 31
+ },
+ {
+  "no": 7,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Arabidopsis lyrata",
+  "NumberOfGATA": 19
+ },
+ {
+  "no": 8,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Arabidopsis thaliana",
+  "NumberOfGATA": 16
+ },
+ {
+  "no": 9,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Arabis alpina",
+  "NumberOfGATA": 28
+ },
+ {
+  "no": 10,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Boechera stricta",
+  "NumberOfGATA": 97
+ },
+ {
+  "no": 11,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Brassica juncea",
+  "NumberOfGATA": 46
+ },
+ {
+  "no": 12,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Brassica napus",
+  "NumberOfGATA": 40
+ },
+ {
+  "no": 13,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Brassica oleracea capitata",
+  "NumberOfGATA": 7
+ },
+ {
+  "no": 14,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Brassica rapa FPsc",
+  "NumberOfGATA": 94
+ },
+ {
+  "no": 15,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Camelina sativa var. DH55",
+  "NumberOfGATA": 39
+ },
+ {
+  "no": 16,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Capsella grandiflora",
+  "NumberOfGATA": 39
+ },
+ {
+  "no": 17,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Capsella rubella",
+  "NumberOfGATA": 26
+ },
+ {
+  "no": 18,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Eutrema salsugineum",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 19,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Schrenkiella parvula",
+  "NumberOfGATA": 55
+ },
+ {
+  "no": 20,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Sisymbrium irio vSiYm2s",
+  "NumberOfGATA": 20
+ },
+ {
+  "no": 21,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. AK34W",
+  "NumberOfGATA": 75
+ },
+ {
+  "no": 22,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. Ames 32873",
+  "NumberOfGATA": 71
+ },
+ {
+  "no": 23,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. LorettoMN",
+  "NumberOfGATA": 57
+ },
+ {
+  "no": 24,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. MN106",
+  "NumberOfGATA": 14
+ },
+ {
+  "no": 25,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. MN134",
+  "NumberOfGATA": 73
+ },
+ {
+  "no": 26,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. PI650286",
+  "NumberOfGATA": 50
+ },
+ {
+  "no": 27,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Brassicaceae",
+  "species": "Thlaspi arvense var. Tibet33",
+  "NumberOfGATA": 5
+ },
+ {
+  "no": 28,
+  "group": "Eudicots",
+  "order": "Brassicales",
+  "family": "Caricaceae",
+  "species": "Carica papaya ASGPB",
+  "NumberOfGATA": 73
+ },
+ {
+  "no": 29,
+  "group": "Eudicots",
+  "order": "Caryophyllales",
+  "family": "Amaranthaceae",
+  "species": "Amaranthus hypochondriacus",
+  "NumberOfGATA": 52
+ },
+ {
+  "no": 30,
+  "group": "Eudicots",
+  "order": "Caryophyllales",
+  "family": "Amaranthaceae",
+  "species": "Beta vulgaris ssp. vulgaris EL10",
+  "NumberOfGATA": 69
+ },
+ {
+  "no": 31,
+  "group": "Eudicots",
+  "order": "Caryophyllales",
+  "family": "Amaranthaceae",
+  "species": "Chenopodium quinoa",
+  "NumberOfGATA": 68
+ },
+ {
+  "no": 32,
+  "group": "Eudicots",
+  "order": "Caryophyllales",
+  "family": "Amaranthaceae",
+  "species": "Spinacia oleracea Spov3",
+  "NumberOfGATA": 83
+ },
+ {
+  "no": 33,
+  "group": "Eudicots",
+  "order": "Caryophyllales",
+  "family": "Caryophyllaceae",
+  "species": "Saponaria officinalis",
+  "NumberOfGATA": 15
+ },
+ {
+  "no": 34,
+  "group": "Eudicots",
+  "order": "Caryophyllales",
+  "family": "Portulacaceae",
+  "species": "Portulaca amilis",
+  "NumberOfGATA": 86
+ },
+ {
+  "no": 35,
+  "group": "Eudicots",
+  "order": "Cucurbitales",
+  "family": "Cucurbitaceae",
+  "species": "Citrullus lanatus",
+  "NumberOfGATA": 2
+ },
+ {
+  "no": 36,
+  "group": "Eudicots",
+  "order": "Cucurbitales",
+  "family": "Cucurbitaceae",
+  "species": "Cucumis melo",
+  "NumberOfGATA": 41
+ },
+ {
+  "no": 37,
+  "group": "Eudicots",
+  "order": "Cucurbitales",
+  "family": "Cucurbitaceae",
+  "species": "Cucumis sativus",
+  "NumberOfGATA": 5
+ },
+ {
+  "no": 38,
+  "group": "Eudicots",
+  "order": "Ericales",
+  "family": "Actinidiaceae",
+  "species": "Actinidia chinensis",
+  "NumberOfGATA": 71
+ },
+ {
+  "no": 39,
+  "group": "Eudicots",
+  "order": "Ericales",
+  "family": "Ericaceae",
+  "species": "Vaccinium darrowii",
+  "NumberOfGATA": 43
+ },
+ {
+  "no": 40,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Arachis hypogaea Line8",
+  "NumberOfGATA": 27
+ },
+ {
+  "no": 41,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Cajanus cajan",
+  "NumberOfGATA": 22
+ },
+ {
+  "no": 42,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Cicer arietinum",
+  "NumberOfGATA": 2
+ },
+ {
+  "no": 43,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Glycine max Wm82",
+  "NumberOfGATA": 46
+ },
+ {
+  "no": 44,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Glycine soja",
+  "NumberOfGATA": 33
+ },
+ {
+  "no": 45,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Lens culinaris",
+  "NumberOfGATA": 57
+ },
+ {
+  "no": 46,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Lens ervoides",
+  "NumberOfGATA": 19
+ },
+ {
+  "no": 47,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Lotus japonicus Lj1.0",
+  "NumberOfGATA": 66
+ },
+ {
+  "no": 48,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Lupinus albus",
+  "NumberOfGATA": 67
+ },
+ {
+  "no": 49,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Lupinus angustifolius",
+  "NumberOfGATA": 55
+ },
+ {
+  "no": 50,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Medicago truncatula Mt4.0",
+  "NumberOfGATA": 23
+ },
+ {
+  "no": 51,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Phaseolus acutifolius",
+  "NumberOfGATA": 44
+ },
+ {
+  "no": 52,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Phaseolus acutifolius WLD",
+  "NumberOfGATA": 81
+ },
+ {
+  "no": 53,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Phaseolus lunatus",
+  "NumberOfGATA": 27
+ },
+ {
+  "no": 54,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Phaseolus vulgaris",
+  "NumberOfGATA": 51
+ },
+ {
+  "no": 55,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Pisum sativum",
+  "NumberOfGATA": 75
+ },
+ {
+  "no": 56,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Trifolium pratense",
+  "NumberOfGATA": 93
+ },
+ {
+  "no": 57,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vicia faba",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 58,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna angularis",
+  "NumberOfGATA": 46
+ },
+ {
+  "no": 59,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna radiata",
+  "NumberOfGATA": 41
+ },
+ {
+  "no": 60,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata",
+  "NumberOfGATA": 41
+ },
+ {
+  "no": 61,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata CB5-2",
+  "NumberOfGATA": 53
+ },
+ {
+  "no": 62,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata Sanzi",
+  "NumberOfGATA": 27
+ },
+ {
+  "no": 63,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata Suvita2",
+  "NumberOfGATA": 8
+ },
+ {
+  "no": 64,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata TZ30",
+  "NumberOfGATA": 2
+ },
+ {
+  "no": 65,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata UCR779",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 66,
+  "group": "Eudicots",
+  "order": "Fabales",
+  "family": "Fabaceae",
+  "species": "Vigna unguiculata ZN016",
+  "NumberOfGATA": 77
+ },
+ {
+  "no": 67,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Betulaceae",
+  "species": "Betula platyphylla",
+  "NumberOfGATA": 75
+ },
+ {
+  "no": 68,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Betulaceae",
+  "species": "Corylus americana var. rush",
+  "NumberOfGATA": 18
+ },
+ {
+  "no": 69,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Betulaceae",
+  "species": "Corylus americana var. winkler",
+  "NumberOfGATA": 41
+ },
+ {
+  "no": 70,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Betulaceae",
+  "species": "Corylus avellana",
+  "NumberOfGATA": 80
+ },
+ {
+  "no": 71,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Fagaceae",
+  "species": "Quercus lobata",
+  "NumberOfGATA": 29
+ },
+ {
+  "no": 72,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Fagaceae",
+  "species": "Quercus rubra",
+  "NumberOfGATA": 97
+ },
+ {
+  "no": 73,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Fagaceae",
+  "species": "Quercus suber",
+  "NumberOfGATA": 70
+ },
+ {
+  "no": 74,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Juglandaceae",
+  "species": "Carya illinoinensis",
+  "NumberOfGATA": 19
+ },
+ {
+  "no": 75,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Juglandaceae",
+  "species": "Carya illinoinensis Elliott",
+  "NumberOfGATA": 56
+ },
+ {
+  "no": 76,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Juglandaceae",
+  "species": "Carya illinoinensis Lakota",
+  "NumberOfGATA": 74
+ },
+ {
+  "no": 77,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Juglandaceae",
+  "species": "Carya illinoinensis Pawnee",
+  "NumberOfGATA": 73
+ },
+ {
+  "no": 78,
+  "group": "Eudicots",
+  "order": "Fagales",
+  "family": "Juglandaceae",
+  "species": "Juglans regia",
+  "NumberOfGATA": 11
+ },
+ {
+  "no": 79,
+  "group": "Eudicots",
+  "order": "Gentianales",
+  "family": "Rubiaceae",
+  "species": "Coffea arabica",
+  "NumberOfGATA": 7
+ },
+ {
+  "no": 80,
+  "group": "Eudicots",
+  "order": "Gentianales",
+  "family": "Rubiaceae",
+  "species": "Coffea arabica geisha",
+  "NumberOfGATA": 88
+ },
+ {
+  "no": 81,
+  "group": "Eudicots",
+  "order": "Gentianales",
+  "family": "Rubiaceae",
+  "species": "Coffea canephora",
+  "NumberOfGATA": 43
+ },
+ {
+  "no": 82,
+  "group": "Eudicots",
+  "order": "Lamiales",
+  "family": "Oleaceae",
+  "species": "Fraxinus excelsior",
+  "NumberOfGATA": 1
+ },
+ {
+  "no": 83,
+  "group": "Eudicots",
+  "order": "Lamiales",
+  "family": "Oleaceae",
+  "species": "Olea europaea",
+  "NumberOfGATA": 86
+ },
+ {
+  "no": 84,
+  "group": "Eudicots",
+  "order": "Lamiales",
+  "family": "Oleaceae",
+  "species": "Olea europaea var. sylvestris",
+  "NumberOfGATA": 2
+ },
+ {
+  "no": 85,
+  "group": "Eudicots",
+  "order": "Lamiales",
+  "family": "Pedaliaceae",
+  "species": "Sesamum indicum",
+  "NumberOfGATA": 80
+ },
+ {
+  "no": 86,
+  "group": "Eudicots",
+  "order": "Lamiales",
+  "family": "Phrymaceae",
+  "species": "Mimulus guttatus",
+  "NumberOfGATA": 94
+ },
+ {
+  "no": 87,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Euphorbiaceae",
+  "species": "Manihot esculenta",
+  "NumberOfGATA": 94
+ },
+ {
+  "no": 88,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Euphorbiaceae",
+  "species": "Ricinus communis",
+  "NumberOfGATA": 15
+ },
+ {
+  "no": 89,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Linaceae",
+  "species": "Linum usitatissimum",
+  "NumberOfGATA": 3
+ },
+ {
+  "no": 90,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Salicaceae",
+  "species": "Populus trichocarpa",
+  "NumberOfGATA": 27
+ },
+ {
+  "no": 91,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Salicaceae",
+  "species": "Populus trichocarpa Stettler14",
+  "NumberOfGATA": 62
+ },
+ {
+  "no": 92,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Salicaceae",
+  "species": "Salix purpurea",
+  "NumberOfGATA": 47
+ },
+ {
+  "no": 93,
+  "group": "Eudicots",
+  "order": "Malpighiales",
+  "family": "Salicaceae",
+  "species": "Salix purpurea Fish Creek",
+  "NumberOfGATA": 46
+ },
+ {
+  "no": 94,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium barbadense",
+  "NumberOfGATA": 47
+ },
+ {
+  "no": 95,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium darwinii",
+  "NumberOfGATA": 94
+ },
+ {
+  "no": 96,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium hirsutum",
+  "NumberOfGATA": 63
+ },
+ {
+  "no": 97,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium hirsutum UA48",
+  "NumberOfGATA": 14
+ },
+ {
+  "no": 98,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium mustelinum",
+  "NumberOfGATA": 61
+ },
+ {
+  "no": 99,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium raimondii",
+  "NumberOfGATA": 40
+ },
+ {
+  "no": 100,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Gossypium tomentosum",
+  "NumberOfGATA": 43
+ },
+ {
+  "no": 101,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Theobroma cacao",
+  "NumberOfGATA": 57
+ },
+ {
+  "no": 102,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Theobroma cacao Belizian Criollo B97-61\/B2",
+  "NumberOfGATA": 12
+ },
+ {
+  "no": 103,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Malvaceae",
+  "species": "Theobroma cacao Matina 1-6",
+  "NumberOfGATA": 99
+ },
+ {
+  "no": 104,
+  "group": "Eudicots",
+  "order": "Malvales",
+  "family": "Tiliaceae",
+  "species": "Corchorus capsularis",
+  "NumberOfGATA": 1
+ },
+ {
+  "no": 105,
+  "group": "Eudicots",
+  "order": "Myrtales",
+  "family": "Myrtaceae",
+  "species": "Corymbia citriodora",
+  "NumberOfGATA": 31
+ },
+ {
+  "no": 106,
+  "group": "Eudicots",
+  "order": "Myrtales",
+  "family": "Myrtaceae",
+  "species": "Eucalyptus grandis",
+  "NumberOfGATA": 70
+ },
+ {
+  "no": 107,
+  "group": "Eudicots",
+  "order": "Ranunculales",
+  "family": "Papaveraceae",
+  "species": "Papaver somniferum",
+  "NumberOfGATA": 10
+ },
+ {
+  "no": 108,
+  "group": "Eudicots",
+  "order": "Ranunculales",
+  "family": "Ranunculaceae",
+  "species": "Aquilegia coerulea",
+  "NumberOfGATA": 33
+ },
+ {
+  "no": 109,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Cannabaceae",
+  "species": "Cannabis sativa female",
+  "NumberOfGATA": 34
+ },
+ {
+  "no": 110,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Moraceae",
+  "species": "Ficus carica",
+  "NumberOfGATA": 53
+ },
+ {
+  "no": 111,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Fragaria vesca",
+  "NumberOfGATA": 54
+ },
+ {
+  "no": 112,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Fragaria x ananassa",
+  "NumberOfGATA": 90
+ },
+ {
+  "no": 113,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Malus domestica",
+  "NumberOfGATA": 44
+ },
+ {
+  "no": 114,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Prunus avium",
+  "NumberOfGATA": 74
+ },
+ {
+  "no": 115,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Prunus dulcis",
+  "NumberOfGATA": 59
+ },
+ {
+  "no": 116,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Prunus persica",
+  "NumberOfGATA": 56
+ },
+ {
+  "no": 117,
+  "group": "Eudicots",
+  "order": "Rosales",
+  "family": "Rosaceae",
+  "species": "Rosa chinensis",
+  "NumberOfGATA": 33
+ },
+ {
+  "no": 118,
+  "group": "Eudicots",
+  "order": "Sapindales",
+  "family": "Anacardiaceae",
+  "species": "Pistacia vera",
+  "NumberOfGATA": 35
+ },
+ {
+  "no": 119,
+  "group": "Eudicots",
+  "order": "Sapindales",
+  "family": "Rutaceae",
+  "species": "Citrus clementina",
+  "NumberOfGATA": 74
+ },
+ {
+  "no": 120,
+  "group": "Eudicots",
+  "order": "Sapindales",
+  "family": "Rutaceae",
+  "species": "Citrus sinensis",
+  "NumberOfGATA": 45
+ },
+ {
+  "no": 121,
+  "group": "Eudicots",
+  "order": "Sapindales",
+  "family": "Rutaceae",
+  "species": "Poncirus trifoliata",
+  "NumberOfGATA": 24
+ },
+ {
+  "no": 122,
+  "group": "Eudicots",
+  "order": "Saxifragales",
+  "family": "Crassulaceae",
+  "species": "Kalanchoe fedtschenkoi",
+  "NumberOfGATA": 68
+ },
+ {
+  "no": 123,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Convolvulaceae",
+  "species": "Ipomoea triloba",
+  "NumberOfGATA": 25
+ },
+ {
+  "no": 124,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Solanaceae",
+  "species": "Capsicum annuum",
+  "NumberOfGATA": 48
+ },
+ {
+  "no": 125,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Solanaceae",
+  "species": "Nicotiana attenuata",
+  "NumberOfGATA": 7
+ },
+ {
+  "no": 126,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Solanaceae",
+  "species": "Solanum lycopersicum",
+  "NumberOfGATA": 35
+ },
+ {
+  "no": 127,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Solanaceae",
+  "species": "Solanum lycopersicum ITAG",
+  "NumberOfGATA": 24
+ },
+ {
+  "no": 128,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Solanaceae",
+  "species": "Solanum tuberosum",
+  "NumberOfGATA": 1
+ },
+ {
+  "no": 129,
+  "group": "Eudicots",
+  "order": "Solanales",
+  "family": "Solanaceae",
+  "species": "Solanum tuberosum RH89-039-16",
+  "NumberOfGATA": 84
+ },
+ {
+  "no": 130,
+  "group": "Eudicots",
+  "order": "Vitales",
+  "family": "Vitaceae",
+  "species": "Vitis vinifera",
+  "NumberOfGATA": 78
+ },
+ {
+  "no": 131,
+  "group": "Monocots",
+  "order": "Alismatales",
+  "family": "Araceae",
+  "species": "Spirodela polyrhiza",
+  "NumberOfGATA": 67
+ },
+ {
+  "no": 132,
+  "group": "Monocots",
+  "order": "Alismatales",
+  "family": "Zosteraceae",
+  "species": "Zostera marina",
+  "NumberOfGATA": 85
+ },
+ {
+  "no": 133,
+  "group": "Monocots",
+  "order": "Asparagales",
+  "family": "Asparagaceae",
+  "species": "Asparagus officinalis",
+  "NumberOfGATA": 21
+ },
+ {
+  "no": 134,
+  "group": "Monocots",
+  "order": "Dioscoreales",
+  "family": "Dioscoreaceae",
+  "species": "Dioscorea alata",
+  "NumberOfGATA": 75
+ },
+ {
+  "no": 135,
+  "group": "Monocots",
+  "order": "Dioscoreales",
+  "family": "Dioscoreaceae",
+  "species": "Dioscorea rotundata",
+  "NumberOfGATA": 99
+ },
+ {
+  "no": 136,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Bromeliaceae",
+  "species": "Ananas comosus",
+  "NumberOfGATA": 74
+ },
+ {
+  "no": 137,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Aegilops tauschii",
+  "NumberOfGATA": 12
+ },
+ {
+  "no": 138,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Aegilops umbellulata",
+  "NumberOfGATA": 55
+ },
+ {
+  "no": 139,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Avena sativa OT3098",
+  "NumberOfGATA": 20
+ },
+ {
+  "no": 140,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Avena sativa Sang",
+  "NumberOfGATA": 44
+ },
+ {
+  "no": 141,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon",
+  "NumberOfGATA": 24
+ },
+ {
+  "no": 142,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR2",
+  "NumberOfGATA": 97
+ },
+ {
+  "no": 143,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR3",
+  "NumberOfGATA": 29
+ },
+ {
+  "no": 144,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR4",
+  "NumberOfGATA": 34
+ },
+ {
+  "no": 145,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR5",
+  "NumberOfGATA": 43
+ },
+ {
+  "no": 146,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR6",
+  "NumberOfGATA": 67
+ },
+ {
+  "no": 147,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR7",
+  "NumberOfGATA": 13
+ },
+ {
+  "no": 148,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR8",
+  "NumberOfGATA": 51
+ },
+ {
+  "no": 149,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon ABR9",
+  "NumberOfGATA": 3
+ },
+ {
+  "no": 150,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Adi-10",
+  "NumberOfGATA": 3
+ },
+ {
+  "no": 151,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Adi-12",
+  "NumberOfGATA": 53
+ },
+ {
+  "no": 152,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Adi-2",
+  "NumberOfGATA": 17
+ },
+ {
+  "no": 153,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Arn1",
+  "NumberOfGATA": 88
+ },
+ {
+  "no": 154,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd1-1",
+  "NumberOfGATA": 62
+ },
+ {
+  "no": 155,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd18-1",
+  "NumberOfGATA": 81
+ },
+ {
+  "no": 156,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd21 AnntCtrl",
+  "NumberOfGATA": 68
+ },
+ {
+  "no": 157,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd21 AsmbCtrl",
+  "NumberOfGATA": 21
+ },
+ {
+  "no": 158,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd21-3",
+  "NumberOfGATA": 62
+ },
+ {
+  "no": 159,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd2-3",
+  "NumberOfGATA": 50
+ },
+ {
+  "no": 160,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd29-1",
+  "NumberOfGATA": 89
+ },
+ {
+  "no": 161,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd30-1",
+  "NumberOfGATA": 42
+ },
+ {
+  "no": 162,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bd3-1",
+  "NumberOfGATA": 87
+ },
+ {
+  "no": 163,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR10c",
+  "NumberOfGATA": 61
+ },
+ {
+  "no": 164,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR11a",
+  "NumberOfGATA": 24
+ },
+ {
+  "no": 165,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR11g",
+  "NumberOfGATA": 49
+ },
+ {
+  "no": 166,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR11i",
+  "NumberOfGATA": 40
+ },
+ {
+  "no": 167,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR12c",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 168,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR13a",
+  "NumberOfGATA": 8
+ },
+ {
+  "no": 169,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR13c",
+  "NumberOfGATA": 84
+ },
+ {
+  "no": 170,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR1i",
+  "NumberOfGATA": 75
+ },
+ {
+  "no": 171,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR2b",
+  "NumberOfGATA": 48
+ },
+ {
+  "no": 172,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR2g",
+  "NumberOfGATA": 46
+ },
+ {
+  "no": 173,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR3c",
+  "NumberOfGATA": 80
+ },
+ {
+  "no": 174,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR5i",
+  "NumberOfGATA": 26
+ },
+ {
+  "no": 175,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR7a",
+  "NumberOfGATA": 5
+ },
+ {
+  "no": 176,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR8i",
+  "NumberOfGATA": 88
+ },
+ {
+  "no": 177,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon BdTR9k",
+  "NumberOfGATA": 41
+ },
+ {
+  "no": 178,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Bis-1",
+  "NumberOfGATA": 83
+ },
+ {
+  "no": 179,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Foz1",
+  "NumberOfGATA": 82
+ },
+ {
+  "no": 180,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Gaz-8",
+  "NumberOfGATA": 53
+ },
+ {
+  "no": 181,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Jer1",
+  "NumberOfGATA": 61
+ },
+ {
+  "no": 182,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Kah-1",
+  "NumberOfGATA": 6
+ },
+ {
+  "no": 183,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Kah-5",
+  "NumberOfGATA": 39
+ },
+ {
+  "no": 184,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Koz-1",
+  "NumberOfGATA": 47
+ },
+ {
+  "no": 185,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Koz-3",
+  "NumberOfGATA": 20
+ },
+ {
+  "no": 186,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Luc1",
+  "NumberOfGATA": 64
+ },
+ {
+  "no": 187,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Mig3",
+  "NumberOfGATA": 11
+ },
+ {
+  "no": 188,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Mon3",
+  "NumberOfGATA": 93
+ },
+ {
+  "no": 189,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Mur1",
+  "NumberOfGATA": 39
+ },
+ {
+  "no": 190,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Per1",
+  "NumberOfGATA": 63
+ },
+ {
+  "no": 191,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Ron2",
+  "NumberOfGATA": 6
+ },
+ {
+  "no": 192,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon S8iic",
+  "NumberOfGATA": 60
+ },
+ {
+  "no": 193,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Sig2",
+  "NumberOfGATA": 0
+ },
+ {
+  "no": 194,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Tek-2",
+  "NumberOfGATA": 65
+ },
+ {
+  "no": 195,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Tek-4",
+  "NumberOfGATA": 8
+ },
+ {
+  "no": 196,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium distachyon Uni2",
+  "NumberOfGATA": 35
+ },
+ {
+  "no": 197,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium hybridum",
+  "NumberOfGATA": 45
+ },
+ {
+  "no": 198,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Brachypodium stacei",
+  "NumberOfGATA": 14
+ },
+ {
+  "no": 199,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Digitaria exilis",
+  "NumberOfGATA": 49
+ },
+ {
+  "no": 200,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Echinochloa crus-galli",
+  "NumberOfGATA": 95
+ },
+ {
+  "no": 201,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Eleusine coracana",
+  "NumberOfGATA": 84
+ },
+ {
+  "no": 202,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Eragrostis curvula",
+  "NumberOfGATA": 87
+ },
+ {
+  "no": 203,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Eragrostis tef",
+  "NumberOfGATA": 9
+ },
+ {
+  "no": 204,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Hordeum vulgare",
+  "NumberOfGATA": 40
+ },
+ {
+  "no": 205,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Hordeum vulgare GoldenPromise",
+  "NumberOfGATA": 28
+ },
+ {
+  "no": 206,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Hordeum vulgare Morex",
+  "NumberOfGATA": 66
+ },
+ {
+  "no": 207,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Hordeum vulgare TRITEX",
+  "NumberOfGATA": 17
+ },
+ {
+  "no": 208,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Leersia perrieri",
+  "NumberOfGATA": 44
+ },
+ {
+  "no": 209,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Lolium perenne",
+  "NumberOfGATA": 96
+ },
+ {
+  "no": 210,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Miscanthus sinensis",
+  "NumberOfGATA": 41
+ },
+ {
+  "no": 211,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oropetium thomaeum",
+  "NumberOfGATA": 7
+ },
+ {
+  "no": 212,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza barthii",
+  "NumberOfGATA": 58
+ },
+ {
+  "no": 213,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza brachyantha",
+  "NumberOfGATA": 93
+ },
+ {
+  "no": 214,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza glaberrima",
+  "NumberOfGATA": 59
+ },
+ {
+  "no": 215,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza glumipatula",
+  "NumberOfGATA": 70
+ },
+ {
+  "no": 216,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza longistaminata",
+  "NumberOfGATA": 80
+ },
+ {
+  "no": 217,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza meridionalis",
+  "NumberOfGATA": 49
+ },
+ {
+  "no": 218,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza nivara",
+  "NumberOfGATA": 82
+ },
+ {
+  "no": 219,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza punctata",
+  "NumberOfGATA": 20
+ },
+ {
+  "no": 220,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza rufipogon",
+  "NumberOfGATA": 89
+ },
+ {
+  "no": 221,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa circum-Aus1 var. N22",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 222,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa circum-Aus2 var. Natel Boro",
+  "NumberOfGATA": 95
+ },
+ {
+  "no": 223,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa circum-Basmati var. ARC 10497",
+  "NumberOfGATA": 76
+ },
+ {
+  "no": 224,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica",
+  "NumberOfGATA": 54
+ },
+ {
+  "no": 225,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Gobol Sail",
+  "NumberOfGATA": 15
+ },
+ {
+  "no": 226,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. IR64",
+  "NumberOfGATA": 54
+ },
+ {
+  "no": 227,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Khao Yai Guang",
+  "NumberOfGATA": 89
+ },
+ {
+  "no": 228,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Larha Mugad",
+  "NumberOfGATA": 69
+ },
+ {
+  "no": 229,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Lima",
+  "NumberOfGATA": 99
+ },
+ {
+  "no": 230,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Liu Xu",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 231,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Minghui 63",
+  "NumberOfGATA": 30
+ },
+ {
+  "no": 232,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. PR106",
+  "NumberOfGATA": 88
+ },
+ {
+  "no": 233,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Indica var. Zhenshan 97",
+  "NumberOfGATA": 20
+ },
+ {
+  "no": 234,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Japonica",
+  "NumberOfGATA": 30
+ },
+ {
+  "no": 235,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Japonica var. Azucena",
+  "NumberOfGATA": 3
+ },
+ {
+  "no": 236,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Japonica var. Chao Meo",
+  "NumberOfGATA": 11
+ },
+ {
+  "no": 237,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Oryza sativa Japonica var. Ketan Nangka",
+  "NumberOfGATA": 29
+ },
+ {
+  "no": 238,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Panicum hallii",
+  "NumberOfGATA": 54
+ },
+ {
+  "no": 239,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Panicum hallii HAL",
+  "NumberOfGATA": 83
+ },
+ {
+  "no": 240,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Panicum virgatum",
+  "NumberOfGATA": 48
+ },
+ {
+  "no": 241,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Paspalum vaginatum",
+  "NumberOfGATA": 2
+ },
+ {
+  "no": 242,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Saccharum spontaneum",
+  "NumberOfGATA": 68
+ },
+ {
+  "no": 243,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Secale cereale",
+  "NumberOfGATA": 58
+ },
+ {
+  "no": 244,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Setaria italica",
+  "NumberOfGATA": 73
+ },
+ {
+  "no": 245,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Setaria viridis",
+  "NumberOfGATA": 89
+ },
+ {
+  "no": 246,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Sorghum bicolor",
+  "NumberOfGATA": 73
+ },
+ {
+  "no": 247,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Sorghum bicolor Rio",
+  "NumberOfGATA": 36
+ },
+ {
+  "no": 248,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Thinopyrum intermedium",
+  "NumberOfGATA": 62
+ },
+ {
+  "no": 249,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum",
+  "NumberOfGATA": 86
+ },
+ {
+  "no": 250,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Arinalrfor",
+  "NumberOfGATA": 71
+ },
+ {
+  "no": 251,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Cadenza",
+  "NumberOfGATA": 73
+ },
+ {
+  "no": 252,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Claire",
+  "NumberOfGATA": 10
+ },
+ {
+  "no": 253,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Jagger",
+  "NumberOfGATA": 84
+ },
+ {
+  "no": 254,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Julius",
+  "NumberOfGATA": 99
+ },
+ {
+  "no": 255,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Kariega",
+  "NumberOfGATA": 67
+ },
+ {
+  "no": 256,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Lancer",
+  "NumberOfGATA": 61
+ },
+ {
+  "no": 257,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Landmark",
+  "NumberOfGATA": 98
+ },
+ {
+  "no": 258,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Mace",
+  "NumberOfGATA": 59
+ },
+ {
+  "no": 259,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Norin61",
+  "NumberOfGATA": 87
+ },
+ {
+  "no": 260,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Paragon",
+  "NumberOfGATA": 58
+ },
+ {
+  "no": 261,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Refseqv2",
+  "NumberOfGATA": 40
+ },
+ {
+  "no": 262,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Renan",
+  "NumberOfGATA": 28
+ },
+ {
+  "no": 263,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Robigus",
+  "NumberOfGATA": 7
+ },
+ {
+  "no": 264,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Stanley",
+  "NumberOfGATA": 63
+ },
+ {
+  "no": 265,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Sy Mattis",
+  "NumberOfGATA": 50
+ },
+ {
+  "no": 266,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum aestivum Weebill",
+  "NumberOfGATA": 3
+ },
+ {
+  "no": 267,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum dicoccoides",
+  "NumberOfGATA": 97
+ },
+ {
+  "no": 268,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum spelta",
+  "NumberOfGATA": 32
+ },
+ {
+  "no": 269,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum turgidum",
+  "NumberOfGATA": 98
+ },
+ {
+  "no": 270,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Triticum urartu",
+  "NumberOfGATA": 37
+ },
+ {
+  "no": 271,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays",
+  "NumberOfGATA": 8
+ },
+ {
+  "no": 272,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays B84",
+  "NumberOfGATA": 35
+ },
+ {
+  "no": 273,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays LH145",
+  "NumberOfGATA": 17
+ },
+ {
+  "no": 274,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays NKH8431",
+  "NumberOfGATA": 53
+ },
+ {
+  "no": 275,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays PH207",
+  "NumberOfGATA": 92
+ },
+ {
+  "no": 276,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays PHB47",
+  "NumberOfGATA": 26
+ },
+ {
+  "no": 277,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays PHB47",
+  "NumberOfGATA": 29
+ },
+ {
+  "no": 278,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays PHJ40",
+  "NumberOfGATA": 70
+ },
+ {
+  "no": 279,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays PHJ40",
+  "NumberOfGATA": 29
+ },
+ {
+  "no": 280,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays RefGen",
+  "NumberOfGATA": 59
+ },
+ {
+  "no": 281,
+  "group": "Monocots",
+  "order": "Poales",
+  "family": "Poaceae",
+  "species": "Zea mays Zm-B73-REFERENCE-NAM-5.0.55",
+  "NumberOfGATA": 81
+ },
+ {
+  "no": 282,
+  "group": "Monocots",
+  "order": "Zingiberales",
+  "family": "Musaceae",
+  "species": "Musa acuminata",
+  "NumberOfGATA": 31
+ },
+ {
+  "no": 283,
+  "group": "Magnoliids",
+  "order": "Laurales",
+  "family": "Lauraceae",
+  "species": "Cinnamomum kanehirae",
+  "NumberOfGATA": 22
+ },
+ {
+  "no": 284,
+  "group": "Basal angiosperm",
+  "order": "Amborellales",
+  "family": "Amborellaceae",
+  "species": "Amborella trichopoda",
+  "NumberOfGATA": 72
+ },
+ {
+  "no": 285,
+  "group": "Basal angiosperm",
+  "order": "Nymphaeales",
+  "family": "Nymphaeaceae",
+  "species": "Nymphaea colorata",
+  "NumberOfGATA": 19
+ },
+ {
+  "no": 286,
+  "group": "Gymnosperm",
+  "order": "Cupressales",
+  "family": "Cupressaceae",
+  "species": "Thuja plicata",
+  "NumberOfGATA": 90
+ },
+ {
+  "no": 287,
+  "group": "Ferns",
+  "order": "Polypodiales",
+  "family": "Pteridaceae",
+  "species": "Ceratopteris richardii",
+  "NumberOfGATA": 33
+ },
+ {
+  "no": 288,
+  "group": "Lycopodiophyta",
+  "order": "Lycophytes",
+  "family": "Selaginellaceae",
+  "species": "Selaginella moellendorffii",
+  "NumberOfGATA": 50
+ },
+ {
+  "no": 289,
+  "group": "Bryophyta",
+  "order": "Funariales",
+  "family": "Funariaceae",
+  "species": "Physcomitrium patens",
+  "NumberOfGATA": 55
+ },
+ {
+  "no": 290,
+  "group": "Bryophyta",
+  "order": "Mosses",
+  "family": "Ditrichaceae",
+  "species": "Ceratodon purpureus GG1",
+  "NumberOfGATA": 31
+ },
+ {
+  "no": 291,
+  "group": "Bryophyta",
+  "order": "Mosses",
+  "family": "Ditrichaceae",
+  "species": "Ceratodon purpureus R40",
+  "NumberOfGATA": 60
+ },
+ {
+  "no": 292,
+  "group": "Bryophyta",
+  "order": "Sphagnales",
+  "family": "Sphagnaceae",
+  "species": "Sphagnum fallax",
+  "NumberOfGATA": 77
+ },
+ {
+  "no": 293,
+  "group": "Bryophyta",
+  "order": "Sphagnales",
+  "family": "Sphagnaceae",
+  "species": "Sphagnum magellanicum",
+  "NumberOfGATA": 65
+ },
+ {
+  "no": 294,
+  "group": "Marchantiophyta",
+  "order": "Marchantiales",
+  "family": "Marchantiaceae",
+  "species": "Marchantia polymorpha",
+  "NumberOfGATA": 27
+ },
+ {
+  "no": 295,
+  "group": "Streptophyta",
+  "order": "Charales",
+  "family": "Characeae",
+  "species": "Chara braunii",
+  "NumberOfGATA": 80
+ },
+ {
+  "no": 296,
+  "group": "Chlorophyta",
+  "order": "Chlamydomonadales",
+  "family": "Chlamydomonadaceae",
+  "species": "Chlamydomonas reinhardtii",
+  "NumberOfGATA": 71
+ },
+ {
+  "no": 297,
+  "group": "Chlorophyta",
+  "order": "Chlamydomonadales",
+  "family": "Chlamydomonadaceae",
+  "species": "Chlamydomonas reinhardtii CC-4532",
+  "NumberOfGATA": 64
+ },
+ {
+  "no": 298,
+  "group": "Chlorophyta",
+  "order": "Chlamydomonadales",
+  "family": "Dunaliellaceae",
+  "species": "Dunaliella salina",
+  "NumberOfGATA": 34
+ },
+ {
+  "no": 299,
+  "group": "Chlorophyta",
+  "order": "Chlamydomonadales",
+  "family": "Volvocaceae",
+  "species": "Volvox carteri",
+  "NumberOfGATA": 48
+ },
+ {
+  "no": 300,
+  "group": "Chlorophyta",
+  "order": "incertae sedis",
+  "family": "Coccomyxaceae",
+  "species": "Coccomyxa subellipsoidea C-169",
+  "NumberOfGATA": 94
+ },
+ {
+  "no": 301,
+  "group": "Chlorophyta",
+  "order": "Mamiellales",
+  "family": "Bathycoccaceae",
+  "species": "Ostreococcus lucimarinus",
+  "NumberOfGATA": 9
+ },
+ {
+  "no": 302,
+  "group": "Chlorophyta",
+  "order": "Mamiellales",
+  "family": "Mamiellaceae",
+  "species": "Micromonas pusilla CCMP1545",
+  "NumberOfGATA": 72
+ },
+ {
+  "no": 303,
+  "group": "Chlorophyta",
+  "order": "Mamiellales",
+  "family": "Mamiellaceae",
+  "species": "Micromonas sp. RCC299",
+  "NumberOfGATA": 11
+ },
+ {
+  "no": 304,
+  "group": "Chlorophyta",
+  "order": "Sphaeropleales",
+  "family": "Chromochloridaceae",
+  "species": "Chromochloris zofingiensis",
+  "NumberOfGATA": 39
+ },
+ {
+  "no": 305,
+  "group": "Rhodophyta",
+  "order": "Bangiales",
+  "family": "Bangiaceae",
+  "species": "Porphyra umbilicalis",
+  "NumberOfGATA": 36
+ },
+ {
+  "no": 306,
+  "group": "Rhodophyta",
+  "order": "Cyanidiales",
+  "family": "Cyanidiaceae",
+  "species": "Cyanidioschyzon merolae",
+  "NumberOfGATA": 79
+ },
+ {
+  "no": 307,
+  "group": "Rhodophyta",
+  "order": "Cyanidiales",
+  "family": "Galdieriaceae",
+  "species": "Galdieria sulphuraria",
+  "NumberOfGATA": 18
+ },
+ {
+  "no": 308,
+  "group": "Rhodophyta",
+  "order": "Gigartinales",
+  "family": "Gigartinaceae",
+  "species": "Chondrus crispus",
+  "NumberOfGATA": 64
+ }
+],
+"Test":[
+ {
+  "No.": 1,
+  "Genome": "Daucus carota",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 2,
+  "Genome": "Daucus carota subsp. sativus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 3,
+  "Genome": "Cynara cardunculus",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/cynara_cardunculus\/pep\/Cynara_cardunculus.CcrdV1.pep.all.fa",
+  "File name": "Cynara_cardunculus.CcrdV1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Cynara_cardunculus.CcrdV1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 4,
+  "Genome": "Helianthus annuus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 5,
+  "Genome": "Lactuca sativa",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 6,
+  "Genome": "Arabidopsis halleri",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 7,
+  "Genome": "Arabidopsis lyrata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 8,
+  "Genome": "Arabidopsis thaliana",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 9,
+  "Genome": "Arabis alpina",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/arabis_alpina\/pep\/Arabis_alpina.A_alpina_V4.pep.all.fa.gz",
+  "File name": "Arabis_alpina.A_alpina_V4.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Arabis_alpina.A_alpina_V4.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 10,
+  "Genome": "Boechera stricta",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 11,
+  "Genome": "Brassica juncea",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/brassica_juncea\/pep\/Brassica_juncea.ASM1870372v1.pep.all.fa.gz",
+  "File name": "Brassica_juncea.ASM1870372v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Brassica_juncea.ASM1870372v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 12,
+  "Genome": "Brassica napus",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/brassica_napus\/pep\/Brassica_napus.AST_PRJEB5043_v1.pep.all.fa",
+  "File name": "Brassica_napus.AST_PRJEB5043_v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Brassica_napus.AST_PRJEB5043_v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 13,
+  "Genome": "Brassica oleracea capitata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 14,
+  "Genome": "Brassica rapa FPsc",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 15,
+  "Genome": "Camelina sativa var. DH55",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 16,
+  "Genome": "Capsella grandiflora",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 17,
+  "Genome": "Capsella rubella",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 18,
+  "Genome": "Eutrema salsugineum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 19,
+  "Genome": "Schrenkiella parvula",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 20,
+  "Genome": "Sisymbrium irio vSiYm2s",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 21,
+  "Genome": "Thlaspi arvense var. AK34W",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 22,
+  "Genome": "Thlaspi arvense var. Ames 32873",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 23,
+  "Genome": "Thlaspi arvense var. LorettoMN",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 24,
+  "Genome": "Thlaspi arvense var. MN106",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 25,
+  "Genome": "Thlaspi arvense var. MN134",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 26,
+  "Genome": "Thlaspi arvense var. PI650286",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 27,
+  "Genome": "Thlaspi arvense var. Tibet33",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 28,
+  "Genome": "Carica papaya ASGPB",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 29,
+  "Genome": "Amaranthus hypochondriacus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 30,
+  "Genome": "Beta vulgaris ssp. vulgaris EL10",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 31,
+  "Genome": "Chenopodium quinoa",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 32,
+  "Genome": "Spinacia oleracea Spov3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 33,
+  "Genome": "Saponaria officinalis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 34,
+  "Genome": "Portulaca amilis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 35,
+  "Genome": "Citrullus lanatus",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/citrullus_lanatus\/pep\/Citrullus_lanatus.Cla97_v1.pep.all.fa",
+  "File name": "Citrullus_lanatus.Cla97_v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Citrullus_lanatus.Cla97_v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 36,
+  "Genome": "Cucumis melo",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/cucumis_melo\/pep\/Cucumis_melo.Melonv4.pep.all.fa",
+  "File name": "Cucumis_melo.Melonv4.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Cucumis_melo.Melonv4.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 37,
+  "Genome": "Cucumis sativus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 38,
+  "Genome": "Actinidia chinensis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/actinidia_chinensis\/pep\/Actinidia_chinensis.Red5_PS1_1.69.0.pep.all.fa.gz",
+  "File name": "Actinidia_chinensis.Red5_PS1_1.69.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Actinidia_chinensis.Red5_PS1_1.69.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 39,
+  "Genome": "Vaccinium darrowii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 40,
+  "Genome": "Arachis hypogaea Line8",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 41,
+  "Genome": "Cajanus cajan",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/cajanus_cajan\/pep\/Cajanus_cajan.C.cajan_V1.0.pep.all.fa",
+  "File name": "Cajanus_cajan.C.cajan_V1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Cajanus_cajan.C.cajan_V1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 42,
+  "Genome": "Cicer arietinum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 43,
+  "Genome": "Glycine max Wm82",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 44,
+  "Genome": "Glycine soja",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 45,
+  "Genome": "Lens culinaris",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 46,
+  "Genome": "Lens ervoides",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 47,
+  "Genome": "Lotus japonicus Lj1.0",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 48,
+  "Genome": "Lupinus albus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 49,
+  "Genome": "Lupinus angustifolius",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/lupinus_angustifolius\/pep\/Lupinus_angustifolius.LupAngTanjil_v1.0.pep.all.fa.gz",
+  "File name": "Lupinus_angustifolius.LupAngTanjil_v1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Lupinus_angustifolius.LupAngTanjil_v1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 50,
+  "Genome": "Medicago truncatula Mt4.0",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 51,
+  "Genome": "Phaseolus acutifolius",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 52,
+  "Genome": "Phaseolus acutifolius WLD",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 53,
+  "Genome": "Phaseolus lunatus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 54,
+  "Genome": "Phaseolus vulgaris",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/phaseolus_vulgaris\/pep\/Phaseolus_vulgaris.PhaVulg1_0.pep.all.fa",
+  "File name": "Phaseolus_vulgaris.PhaVulg1_0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Phaseolus_vulgaris.PhaVulg1_0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 55,
+  "Genome": "Pisum sativum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/pisum_sativum\/pep\/Pisum_sativum.Pisum_sativum_v1a.pep.all.fa.gz",
+  "File name": "Pisum_sativum.Pisum_sativum_v1a.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Pisum_sativum.Pisum_sativum_v1a.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 56,
+  "Genome": "Trifolium pratense",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 57,
+  "Genome": "Vicia faba",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 58,
+  "Genome": "Vigna angularis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/vigna_angularis\/pep\/Vigna_angularis.Vigan1.1.pep.all.fa.gz",
+  "File name": "Vigna_angularis.Vigan1.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Vigna_angularis.Vigan1.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 59,
+  "Genome": "Vigna radiata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/vigna_radiata\/pep\/Vigna_radiata.Vradiata_ver6.pep.all.fa.gz",
+  "File name": "Vigna_radiata.Vradiata_ver6.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Vigna_radiata.Vradiata_ver6.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 60,
+  "Genome": "Vigna unguiculata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 61,
+  "Genome": "Vigna unguiculata CB5-2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 62,
+  "Genome": "Vigna unguiculata Sanzi",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 63,
+  "Genome": "Vigna unguiculata Suvita2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 64,
+  "Genome": "Vigna unguiculata TZ30",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 65,
+  "Genome": "Vigna unguiculata UCR779",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 66,
+  "Genome": "Vigna unguiculata ZN016",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 67,
+  "Genome": "Betula platyphylla",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 68,
+  "Genome": "Corylus americana var. rush",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 69,
+  "Genome": "Corylus americana var. winkler",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 70,
+  "Genome": "Corylus avellana",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/corylus_avellana\/pep\/Corylus_avellana.CavTom2PMs-1.0.pep.all.fa.gz",
+  "File name": "Corylus_avellana.CavTom2PMs-1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Corylus_avellana.CavTom2PMs-1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 71,
+  "Genome": "Quercus lobata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/quercus_lobata\/pep\/Quercus_lobata.ValleyOak3.0.pep.all.fa",
+  "File name": "Quercus_lobata.ValleyOak3.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Quercus_lobata.ValleyOak3.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 72,
+  "Genome": "Quercus rubra",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 73,
+  "Genome": "Quercus suber",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/quercus_suber\/pep\/Quercus_suber.CorkOak1.0.pep.all.fa",
+  "File name": "Quercus_suber.CorkOak1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Quercus_suber.CorkOak1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 74,
+  "Genome": "Carya illinoinensis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 75,
+  "Genome": "Carya illinoinensis Elliott",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 76,
+  "Genome": "Carya illinoinensis Lakota",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 77,
+  "Genome": "Carya illinoinensis Pawnee",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 78,
+  "Genome": "Juglans regia",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/juglans_regia\/pep\/Juglans_regia.Walnut_2.0.pep.all.fa.gz",
+  "File name": "Juglans_regia.Walnut_2.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Juglans_regia.Walnut_2.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 79,
+  "Genome": "Coffea arabica",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 80,
+  "Genome": "Coffea arabica geisha",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 81,
+  "Genome": "Coffea canephora",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/coffea_canephora\/pep\/Coffea_canephora.AUK_PRJEB4211_v1.pep.all.fa.gz",
+  "File name": "Coffea_canephora.AUK_PRJEB4211_v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Coffea_canephora.AUK_PRJEB4211_v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 82,
+  "Genome": "Fraxinus excelsior",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/fraxinus_excelsior\/pep\/Fraxinus_excelsior.BATG-0.5.pep.all.fa.gz",
+  "File name": "Fraxinus_excelsior.BATG-0.5.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Fraxinus_excelsior.BATG-0.5.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 83,
+  "Genome": "Olea europaea",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 84,
+  "Genome": "Olea europaea var. sylvestris",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/olea_europaea_sylvestris\/pep\/Olea_europaea_sylvestris.O_europaea_v1.pep.all.fa",
+  "File name": "Olea_europaea_sylvestris.O_europaea_v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Olea_europaea_sylvestris.O_europaea_v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 85,
+  "Genome": "Sesamum indicum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/sesamum_indicum\/pep\/Sesamum_indicum.S_indicum_v1.0.pep.all.fa",
+  "File name": "Sesamum_indicum.S_indicum_v1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Sesamum_indicum.S_indicum_v1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 86,
+  "Genome": "Mimulus guttatus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 87,
+  "Genome": "Manihot esculenta",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 88,
+  "Genome": "Ricinus communis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 89,
+  "Genome": "Linum usitatissimum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 90,
+  "Genome": "Populus trichocarpa",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 91,
+  "Genome": "Populus trichocarpa Stettler14",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 92,
+  "Genome": "Salix purpurea",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 93,
+  "Genome": "Salix purpurea Fish Creek",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 94,
+  "Genome": "Gossypium barbadense",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 95,
+  "Genome": "Gossypium darwinii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 96,
+  "Genome": "Gossypium hirsutum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 97,
+  "Genome": "Gossypium hirsutum UA48",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 98,
+  "Genome": "Gossypium mustelinum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 99,
+  "Genome": "Gossypium raimondii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 100,
+  "Genome": "Gossypium tomentosum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 101,
+  "Genome": "Theobroma cacao",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 102,
+  "Genome": "Theobroma cacao Belizian Criollo B97-61\/B2",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/theobroma_cacao_criollo\/pep\/Theobroma_cacao_criollo.Criollo_cocoa_genome_V2.pep.all.fa.gz",
+  "File name": "Theobroma_cacao_criollo.Criollo_cocoa_genome_V2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Theobroma_cacao_criollo.Criollo_cocoa_genome_V2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 103,
+  "Genome": "Theobroma cacao Matina 1-6",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/theobroma_cacao\/pep\/Theobroma_cacao.Theobroma_cacao_20110822.pep.all.fa.gz",
+  "File name": "Theobroma_cacao.Theobroma_cacao_20110822.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Theobroma_cacao.Theobroma_cacao_20110822.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 104,
+  "Genome": "Corchorus capsularis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/corchorus_capsularis\/pep\/Corchorus_capsularis.CCACVL1_1.0.pep.all.fa.gz",
+  "File name": "Corchorus_capsularis.CCACVL1_1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Corchorus_capsularis.CCACVL1_1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 105,
+  "Genome": "Corymbia citriodora",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 106,
+  "Genome": "Eucalyptus grandis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 107,
+  "Genome": "Papaver somniferum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/papaver_somniferum\/pep\/Papaver_somniferum.ASM357369v1.pep.all.fa.gz",
+  "File name": "Papaver_somniferum.ASM357369v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Papaver_somniferum.ASM357369v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 108,
+  "Genome": "Aquilegia coerulea",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 109,
+  "Genome": "Cannabis sativa female",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/cannabis_sativa_female\/pep\/Cannabis_sativa_female.cs10.pep.all.fa",
+  "File name": "Cannabis_sativa_female.cs10.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Cannabis_sativa_female.cs10.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 110,
+  "Genome": "Ficus carica",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/ficus_carica\/pep\/Ficus_carica.UNIPI_FiCari_1.0.pep.all.fa",
+  "File name": "Ficus_carica.UNIPI_FiCari_1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Ficus_carica.UNIPI_FiCari_1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 111,
+  "Genome": "Fragaria vesca",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 112,
+  "Genome": "Fragaria x ananassa",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 113,
+  "Genome": "Malus domestica",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 114,
+  "Genome": "Prunus avium",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/prunus_avium\/pep\/Prunus_avium.PAV_r1.0.pep.all.fa.gz",
+  "File name": "Prunus_avium.PAV_r1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Prunus_avium.PAV_r1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 115,
+  "Genome": "Prunus dulcis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/prunus_dulcis\/pep\/Prunus_dulcis.ALMONDv2.pep.all.fa.gz",
+  "File name": "Prunus_dulcis.ALMONDv2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Prunus_dulcis.ALMONDv2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 116,
+  "Genome": "Prunus persica",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 117,
+  "Genome": "Rosa chinensis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/rosa_chinensis\/pep\/Rosa_chinensis.RchiOBHm-V2.pep.all.fa.gz",
+  "File name": "Rosa_chinensis.RchiOBHm-V2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Rosa_chinensis.RchiOBHm-V2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 118,
+  "Genome": "Pistacia vera",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/pistacia_vera\/pep\/Pistacia_vera.PisVer_v2.pep.all.fa.gz",
+  "File name": "Pistacia_vera.PisVer_v2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Pistacia_vera.PisVer_v2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 119,
+  "Genome": "Citrus clementina",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 120,
+  "Genome": "Citrus sinensis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 121,
+  "Genome": "Poncirus trifoliata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 122,
+  "Genome": "Kalanchoe fedtschenkoi",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 123,
+  "Genome": "Ipomoea triloba",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/ipomoea_triloba\/pep\/Ipomoea_triloba.ASM357664v1.pep.all.fa.gz",
+  "File name": "Ipomoea_triloba.ASM357664v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Ipomoea_triloba.ASM357664v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 124,
+  "Genome": "Capsicum annuum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/capsicum_annuum\/pep\/Capsicum_annuum.ASM51225v2.pep.all.fa.gz",
+  "File name": "Capsicum_annuum.ASM51225v2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Capsicum_annuum.ASM51225v2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 125,
+  "Genome": "Nicotiana attenuata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/nicotiana_attenuata\/pep\/Nicotiana_attenuata.NIATTr2.pep.all.fa",
+  "File name": "Nicotiana_attenuata.NIATTr2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Nicotiana_attenuata.NIATTr2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 126,
+  "Genome": "Solanum lycopersicum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/solanum_lycopersicum\/pep\/Solanum_lycopersicum.SL3.0.pep.all.fa.gz",
+  "File name": "Solanum_lycopersicum.SL3.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Solanum_lycopersicum.SL3.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 127,
+  "Genome": "Solanum lycopersicum ITAG",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 128,
+  "Genome": "Solanum tuberosum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 129,
+  "Genome": "Solanum tuberosum RH89-039-16",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/solanum_tuberosum_rh8903916\/pep\/Solanum_tuberosum_rh8903916.ASM1418947v1.pep.all.fa",
+  "File name": "Solanum_tuberosum_rh8903916.ASM1418947v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Solanum_tuberosum_rh8903916.ASM1418947v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 130,
+  "Genome": "Vitis vinifera",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 131,
+  "Genome": "Spirodela polyrhiza",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 132,
+  "Genome": "Zostera marina",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 133,
+  "Genome": "Asparagus officinalis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 134,
+  "Genome": "Dioscorea alata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 135,
+  "Genome": "Dioscorea rotundata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/dioscorea_rotundata\/pep\/Dioscorea_rotundata.TDr96_F1_v2_PseudoChromosome.pep.all.fa",
+  "File name": "Dioscorea_rotundata.TDr96_F1_v2_PseudoChromosome.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Dioscorea_rotundata.TDr96_F1_v2_PseudoChromosome.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 136,
+  "Genome": "Ananas comosus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 137,
+  "Genome": "Aegilops tauschii",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/aegilops_tauschii\/pep\/Aegilops_tauschii.Aet_v4.0.pep.all.fa",
+  "File name": "Aegilops_tauschii.Aet_v4.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Aegilops_tauschii.Aet_v4.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 138,
+  "Genome": "Aegilops umbellulata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/aegilops_umbellulata\/pep\/Aegilops_umbellulata.TA1851.pep.all.fa.gz",
+  "File name": "Aegilops_umbellulata.TA1851.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Aegilops_umbellulata.TA1851.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 139,
+  "Genome": "Avena sativa OT3098",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/avena_sativa_ot3098\/pep\/Avena_sativa_ot3098.Oat_OT3098_v2.pep.all.fa.gz",
+  "File name": "Avena_sativa_ot3098.Oat_OT3098_v2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Avena_sativa_ot3098.Oat_OT3098_v2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 140,
+  "Genome": "Avena sativa Sang",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/avena_sativa_sang\/pep\/Avena_sativa_sang.Asativa_sang.v1.1.pep.all.fa",
+  "File name": "Avena_sativa_sang.Asativa_sang.v1.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Avena_sativa_sang.Asativa_sang.v1.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 141,
+  "Genome": "Brachypodium distachyon",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 142,
+  "Genome": "Brachypodium distachyon ABR2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 143,
+  "Genome": "Brachypodium distachyon ABR3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 144,
+  "Genome": "Brachypodium distachyon ABR4",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 145,
+  "Genome": "Brachypodium distachyon ABR5",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 146,
+  "Genome": "Brachypodium distachyon ABR6",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 147,
+  "Genome": "Brachypodium distachyon ABR7",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 148,
+  "Genome": "Brachypodium distachyon ABR8",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 149,
+  "Genome": "Brachypodium distachyon ABR9",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 150,
+  "Genome": "Brachypodium distachyon Adi-10",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 151,
+  "Genome": "Brachypodium distachyon Adi-12",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 152,
+  "Genome": "Brachypodium distachyon Adi-2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 153,
+  "Genome": "Brachypodium distachyon Arn1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 154,
+  "Genome": "Brachypodium distachyon Bd1-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 155,
+  "Genome": "Brachypodium distachyon Bd18-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 156,
+  "Genome": "Brachypodium distachyon Bd21 AnntCtrl",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 157,
+  "Genome": "Brachypodium distachyon Bd21 AsmbCtrl",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 158,
+  "Genome": "Brachypodium distachyon Bd21-3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 159,
+  "Genome": "Brachypodium distachyon Bd2-3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 160,
+  "Genome": "Brachypodium distachyon Bd29-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 161,
+  "Genome": "Brachypodium distachyon Bd30-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 162,
+  "Genome": "Brachypodium distachyon Bd3-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 163,
+  "Genome": "Brachypodium distachyon BdTR10c",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 164,
+  "Genome": "Brachypodium distachyon BdTR11a",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 165,
+  "Genome": "Brachypodium distachyon BdTR11g",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 166,
+  "Genome": "Brachypodium distachyon BdTR11i",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 167,
+  "Genome": "Brachypodium distachyon BdTR12c",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 168,
+  "Genome": "Brachypodium distachyon BdTR13a",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 169,
+  "Genome": "Brachypodium distachyon BdTR13c",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 170,
+  "Genome": "Brachypodium distachyon BdTR1i",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 171,
+  "Genome": "Brachypodium distachyon BdTR2b",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 172,
+  "Genome": "Brachypodium distachyon BdTR2g",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 173,
+  "Genome": "Brachypodium distachyon BdTR3c",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 174,
+  "Genome": "Brachypodium distachyon BdTR5i",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 175,
+  "Genome": "Brachypodium distachyon BdTR7a",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 176,
+  "Genome": "Brachypodium distachyon BdTR8i",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 177,
+  "Genome": "Brachypodium distachyon BdTR9k",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 178,
+  "Genome": "Brachypodium distachyon Bis-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 179,
+  "Genome": "Brachypodium distachyon Foz1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 180,
+  "Genome": "Brachypodium distachyon Gaz-8",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 181,
+  "Genome": "Brachypodium distachyon Jer1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 182,
+  "Genome": "Brachypodium distachyon Kah-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 183,
+  "Genome": "Brachypodium distachyon Kah-5",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 184,
+  "Genome": "Brachypodium distachyon Koz-1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 185,
+  "Genome": "Brachypodium distachyon Koz-3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 186,
+  "Genome": "Brachypodium distachyon Luc1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 187,
+  "Genome": "Brachypodium distachyon Mig3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 188,
+  "Genome": "Brachypodium distachyon Mon3",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 189,
+  "Genome": "Brachypodium distachyon Mur1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 190,
+  "Genome": "Brachypodium distachyon Per1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 191,
+  "Genome": "Brachypodium distachyon Ron2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 192,
+  "Genome": "Brachypodium distachyon S8iic",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 193,
+  "Genome": "Brachypodium distachyon Sig2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 194,
+  "Genome": "Brachypodium distachyon Tek-2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 195,
+  "Genome": "Brachypodium distachyon Tek-4",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 196,
+  "Genome": "Brachypodium distachyon Uni2",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 197,
+  "Genome": "Brachypodium hybridum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 198,
+  "Genome": "Brachypodium stacei",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 199,
+  "Genome": "Digitaria exilis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/digitaria_exilis\/pep\/Digitaria_exilis.Fonio_CM05836.pep.all.fa.gz",
+  "File name": "Digitaria_exilis.Fonio_CM05836.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Digitaria_exilis.Fonio_CM05836.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 200,
+  "Genome": "Echinochloa crus-galli",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/echinochloa_crusgalli\/pep\/Echinochloa_crusgalli.ec_v3.pep.all.fa.gz",
+  "File name": "Echinochloa_crusgalli.ec_v3.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Echinochloa_crusgalli.ec_v3.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 201,
+  "Genome": "Eleusine coracana",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 202,
+  "Genome": "Eragrostis curvula",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/eragrostis_curvula\/pep\/Eragrostis_curvula.CERZOS_E.curvula1.0.pep.all.fa.gz",
+  "File name": "Eragrostis_curvula.CERZOS_E.curvula1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Eragrostis_curvula.CERZOS_E.curvula1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 203,
+  "Genome": "Eragrostis tef",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/eragrostis_tef\/pep\/Eragrostis_tef.Salk_teff_dabbi_3.0.pep.all.fa.gz",
+  "File name": "Eragrostis_tef.Salk_teff_dabbi_3.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Eragrostis_tef.Salk_teff_dabbi_3.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 204,
+  "Genome": "Hordeum vulgare",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 205,
+  "Genome": "Hordeum vulgare GoldenPromise",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/hordeum_vulgare_goldenpromise\/pep\/Hordeum_vulgare_goldenpromise.GPv1.pep.all.fa",
+  "File name": "Hordeum_vulgare_goldenpromise.GPv1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Hordeum_vulgare_goldenpromise.GPv1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 206,
+  "Genome": "Hordeum vulgare Morex",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 207,
+  "Genome": "Hordeum vulgare TRITEX",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/hordeum_vulgare_tritex\/pep\/Hordeum_vulgare_tritex.Morex_V2_scaf.pep.all.fa.gz",
+  "File name": "Hordeum_vulgare_tritex.Morex_V2_scaf.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Hordeum_vulgare_tritex.Morex_V2_scaf.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 208,
+  "Genome": "Leersia perrieri",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/leersia_perrieri\/pep\/Leersia_perrieri.Lperr_V1.4.pep.all.fa.gz",
+  "File name": "Leersia_perrieri.Lperr_V1.4.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Leersia_perrieri.Lperr_V1.4.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 209,
+  "Genome": "Lolium perenne",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/lolium_perenne\/pep\/Lolium_perenne.MPB_Lper_Kyuss_1697.pep.all.fa",
+  "File name": "Lolium_perenne.MPB_Lper_Kyuss_1697.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Lolium_perenne.MPB_Lper_Kyuss_1697.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 210,
+  "Genome": "Miscanthus sinensis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 211,
+  "Genome": "Oropetium thomaeum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 212,
+  "Genome": "Oryza barthii",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_barthii\/pep\/Oryza_barthii.O.barthii_v1.pep.all.fa",
+  "File name": "Oryza_barthii.O.barthii_v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_barthii.O.barthii_v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 213,
+  "Genome": "Oryza brachyantha",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_brachyantha\/pep\/Oryza_brachyantha.Oryza_brachyantha.v1.4b.pep.all.fa",
+  "File name": "Oryza_brachyantha.Oryza_brachyantha.v1.4b.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_brachyantha.Oryza_brachyantha.v1.4b.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 214,
+  "Genome": "Oryza glaberrima",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_glaberrima\/pep\/Oryza_glaberrima.Oryza_glaberrima_V1.pep.all.fa.gz",
+  "File name": "Oryza_glaberrima.Oryza_glaberrima_V1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_glaberrima.Oryza_glaberrima_V1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 215,
+  "Genome": "Oryza glumipatula",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_glumipatula\/pep\/Oryza_glumipatula.Oryza_glumaepatula_v1.5.pep.all.fa.gz",
+  "File name": "Oryza_glumipatula.Oryza_glumaepatula_v1.5.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_glumipatula.Oryza_glumaepatula_v1.5.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 216,
+  "Genome": "Oryza longistaminata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_longistaminata\/pep\/Oryza_longistaminata.O_longistaminata_v1.0.pep.all.fa.gz",
+  "File name": "Oryza_longistaminata.O_longistaminata_v1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_longistaminata.O_longistaminata_v1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 217,
+  "Genome": "Oryza meridionalis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_meridionalis\/pep\/Oryza_meridionalis.Oryza_meridionalis_v1.3.pep.all.fa.gz",
+  "File name": "Oryza_meridionalis.Oryza_meridionalis_v1.3.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_meridionalis.Oryza_meridionalis_v1.3.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 218,
+  "Genome": "Oryza nivara",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_nivara\/pep\/Oryza_nivara.Oryza_nivara_v1.0.pep.all.fa",
+  "File name": "Oryza_nivara.Oryza_nivara_v1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_nivara.Oryza_nivara_v1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 219,
+  "Genome": "Oryza punctata",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_punctata\/pep\/Oryza_punctata.Oryza_punctata_v1.2.pep.all.fa",
+  "File name": "Oryza_punctata.Oryza_punctata_v1.2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_punctata.Oryza_punctata_v1.2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 220,
+  "Genome": "Oryza rufipogon",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_rufipogon\/pep\/Oryza_rufipogon.OR_W1943.pep.all.fa",
+  "File name": "Oryza_rufipogon.OR_W1943.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_rufipogon.OR_W1943.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 221,
+  "Genome": "Oryza sativa circum-Aus1 var. N22",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_n22\/pep\/Oryza_sativa_n22.OsN22RS2.pep.all.fa",
+  "File name": "Oryza_sativa_n22.OsN22RS2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_n22.OsN22RS2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 222,
+  "Genome": "Oryza sativa circum-Aus2 var. Natel Boro",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_natelboro\/pep\/Oryza_sativa_natelboro.Os127652RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_natelboro.Os127652RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_natelboro.Os127652RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 223,
+  "Genome": "Oryza sativa circum-Basmati var. ARC 10497",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_arc\/pep\/Oryza_sativa_arc.Os117425RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_arc.Os117425RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_arc.Os117425RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 224,
+  "Genome": "Oryza sativa Indica",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_indica\/pep\/Oryza_indica.ASM465v1.pep.all.fa",
+  "File name": "Oryza_indica.ASM465v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_indica.ASM465v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 225,
+  "Genome": "Oryza sativa Indica var. Gobol Sail",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_gobolsailbalam\/pep\/Oryza_sativa_gobolsailbalam.Os132424RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_gobolsailbalam.Os132424RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_gobolsailbalam.Os132424RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 226,
+  "Genome": "Oryza sativa Indica var. IR64",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_ir64\/pep\/Oryza_sativa_ir64.OsIR64RS1.pep.all.fa",
+  "File name": "Oryza_sativa_ir64.OsIR64RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_ir64.OsIR64RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 227,
+  "Genome": "Oryza sativa Indica var. Khao Yai Guang",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_khaoyaiguang\/pep\/Oryza_sativa_khaoyaiguang.Os127518RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_khaoyaiguang.Os127518RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_khaoyaiguang.Os127518RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 228,
+  "Genome": "Oryza sativa Indica var. Larha Mugad",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_larhamugad\/pep\/Oryza_sativa_larhamugad.Os125619RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_larhamugad.Os125619RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_larhamugad.Os125619RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 229,
+  "Genome": "Oryza sativa Indica var. Lima",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_lima\/pep\/Oryza_sativa_lima.Os127564RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_lima.Os127564RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_lima.Os127564RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 230,
+  "Genome": "Oryza sativa Indica var. Liu Xu",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_liuxu\/pep\/Oryza_sativa_liuxu.Os125827RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_liuxu.Os125827RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_liuxu.Os125827RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 231,
+  "Genome": "Oryza sativa Indica var. Minghui 63",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_mh63\/pep\/Oryza_sativa_mh63.MH63RS2.pep.all.fa.gz",
+  "File name": "Oryza_sativa_mh63.MH63RS2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_mh63.MH63RS2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 232,
+  "Genome": "Oryza sativa Indica var. PR106",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_pr106\/pep\/Oryza_sativa_pr106.Os127742RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_pr106.Os127742RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_pr106.Os127742RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 233,
+  "Genome": "Oryza sativa Indica var. Zhenshan 97",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_zs97\/pep\/Oryza_sativa_zs97.ZS97RS3.pep.all.fa.gz",
+  "File name": "Oryza_sativa_zs97.ZS97RS3.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_zs97.ZS97RS3.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 234,
+  "Genome": "Oryza sativa Japonica",
+  "Source": "EnsemblPlants",
+  "Download URL": "Update 필요",
+  "File name": "Update 필요"
+ },
+ {
+  "No.": 235,
+  "Genome": "Oryza sativa Japonica var. Azucena",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_azucena\/pep\/Oryza_sativa_azucena.AzucenaRS1.pep.all.fa",
+  "File name": "Oryza_sativa_azucena.AzucenaRS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_azucena.AzucenaRS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 236,
+  "Genome": "Oryza sativa Japonica var. Chao Meo",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_chaomeo\/pep\/Oryza_sativa_chaomeo.Os132278RS1.pep.all.fa.gz",
+  "File name": "Oryza_sativa_chaomeo.Os132278RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_chaomeo.Os132278RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 237,
+  "Genome": "Oryza sativa Japonica var. Ketan Nangka",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/oryza_sativa_ketannangka\/pep\/Oryza_sativa_ketannangka.Os128077RS1.pep.all.fa",
+  "File name": "Oryza_sativa_ketannangka.Os128077RS1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Oryza_sativa_ketannangka.Os128077RS1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 238,
+  "Genome": "Panicum hallii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 239,
+  "Genome": "Panicum hallii HAL",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 240,
+  "Genome": "Panicum virgatum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 241,
+  "Genome": "Paspalum vaginatum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 242,
+  "Genome": "Saccharum spontaneum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/saccharum_spontaneum\/pep\/Saccharum_spontaneum.Sspon.HiC_chr_asm.pep.all.fa",
+  "File name": "Update 필요"
+ },
+ {
+  "No.": 243,
+  "Genome": "Secale cereale",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/secale_cereale\/pep\/Secale_cereale.Rye_Lo7_2018_v1p1p1.pep.all.fa.gz",
+  "File name": "Secale_cereale.Rye_Lo7_2018_v1p1p1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Secale_cereale.Rye_Lo7_2018_v1p1p1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 244,
+  "Genome": "Setaria italica",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 245,
+  "Genome": "Setaria viridis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 246,
+  "Genome": "Sorghum bicolor",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 247,
+  "Genome": "Sorghum bicolor Rio",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 248,
+  "Genome": "Thinopyrum intermedium",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 249,
+  "Genome": "Triticum aestivum",
+  "Source": "EnsemblPlants",
+  "Download URL": "Update 필요",
+  "File name": "Update 필요"
+ },
+ {
+  "No.": 250,
+  "Genome": "Triticum aestivum Arinalrfor",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_arinalrfor\/pep\/Triticum_aestivum_arinalrfor.PGSBv2.1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_arinalrfor.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_arinalrfor.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 251,
+  "Genome": "Triticum aestivum Cadenza",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_cadenza\/pep\/Triticum_aestivum_cadenza.EIv1.1.pep.all.fa",
+  "File name": "Triticum_aestivum_cadenza.EIv1.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_cadenza.EIv1.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 252,
+  "Genome": "Triticum aestivum Claire",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_claire\/pep\/Triticum_aestivum_claire.EIv1.1.pep.all.fa",
+  "File name": "Triticum_aestivum_claire.EIv1.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_claire.EIv1.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 253,
+  "Genome": "Triticum aestivum Jagger",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_jagger\/pep\/Triticum_aestivum_jagger.PGSBv2.1.pep.all.fa",
+  "File name": "Triticum_aestivum_jagger.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_jagger.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 254,
+  "Genome": "Triticum aestivum Julius",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_julius\/pep\/Triticum_aestivum_julius.PGSBv2.1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_julius.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_julius.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 255,
+  "Genome": "Triticum aestivum Kariega",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_kariega\/pep\/Triticum_aestivum_kariega.Tae_Kariega_v1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_kariega.Tae_Kariega_v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_kariega.Tae_Kariega_v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 256,
+  "Genome": "Triticum aestivum Lancer",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_lancer\/pep\/Triticum_aestivum_lancer.PGSBv2.1.pep.all.fa",
+  "File name": "Triticum_aestivum_lancer.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_lancer.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 257,
+  "Genome": "Triticum aestivum Landmark",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_landmark\/pep\/Triticum_aestivum_landmark.PGSBv2.1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_landmark.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_landmark.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 258,
+  "Genome": "Triticum aestivum Mace",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_mace\/pep\/Triticum_aestivum_mace.PGSBv2.1.pep.all.fa",
+  "File name": "Triticum_aestivum_mace.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_mace.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 259,
+  "Genome": "Triticum aestivum Norin61",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_norin61\/pep\/",
+  "File name": "Update 필요"
+ },
+ {
+  "No.": 260,
+  "Genome": "Triticum aestivum Paragon",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_paragon\/pep\/Triticum_aestivum_paragon.EIv1.1.pep.all.fa",
+  "File name": "Triticum_aestivum_paragon.EIv1.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_paragon.EIv1.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 261,
+  "Genome": "Triticum aestivum Refseqv2",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_refseqv2\/pep\/Triticum_aestivum_refseqv2.IWGSC_RefSeq_v2.1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_refseqv2.IWGSC_RefSeq_v2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_refseqv2.IWGSC_RefSeq_v2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 262,
+  "Genome": "Triticum aestivum Renan",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_renan\/pep\/Triticum_aestivum_renan.Triticum_aestivum_Renan_v2.1.pep.all.fa",
+  "File name": "Triticum_aestivum_renan.Triticum_aestivum_Renan_v2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_renan.Triticum_aestivum_Renan_v2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 263,
+  "Genome": "Triticum aestivum Robigus",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_robigus\/pep\/Triticum_aestivum_robigus.EIv1.1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_robigus.EIv1.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_robigus.EIv1.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 264,
+  "Genome": "Triticum aestivum Stanley",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_stanley\/pep\/Triticum_aestivum_stanley.PGSBv2.2.pep.all.fa",
+  "File name": "Triticum_aestivum_stanley.PGSBv2.2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_stanley.PGSBv2.2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 265,
+  "Genome": "Triticum aestivum Sy Mattis",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_mattis\/pep\/Triticum_aestivum_mattis.PGSBv2.1.pep.all.fa.gz",
+  "File name": "Triticum_aestivum_mattis.PGSBv2.1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_mattis.PGSBv2.1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 266,
+  "Genome": "Triticum aestivum Weebill",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_aestivum_weebil\/pep\/Triticum_aestivum_weebil.WeebilV1.pep.all.fa",
+  "File name": "Triticum_aestivum_weebil.WeebilV1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_aestivum_weebil.WeebilV1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 267,
+  "Genome": "Triticum dicoccoides",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_dicoccoides\/pep\/Triticum_dicoccoides.WEWSeq_v.1.0.pep.all.fa.gz",
+  "File name": "Triticum_dicoccoides.WEWSeq_v.1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_dicoccoides.WEWSeq_v.1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 268,
+  "Genome": "Triticum spelta",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_spelta\/pep\/Triticum_spelta.PGSBv2.0.pep.all.fa.gz",
+  "File name": "Triticum_spelta.PGSBv2.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_spelta.PGSBv2.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 269,
+  "Genome": "Triticum turgidum",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_turgidum\/pep\/Triticum_turgidum.Svevo.v1.pep.all.fa.gz",
+  "File name": "Triticum_turgidum.Svevo.v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_turgidum.Svevo.v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 270,
+  "Genome": "Triticum urartu",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/triticum_urartu\/pep\/Triticum_urartu.IGDB.pep.all.fa",
+  "File name": "Triticum_urartu.IGDB.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Triticum_urartu.IGDB.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 271,
+  "Genome": "Zea mays",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/zea_mays\/pep\/Zea_mays.Zm-B73-REFERENCE-NAM-5.0.pep.all.fa",
+  "File name": "Zea_mays.Zm-B73-REFERENCE-NAM-5.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Zea_mays.Zm-B73-REFERENCE-NAM-5.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 272,
+  "Genome": "Zea mays B84",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 273,
+  "Genome": "Zea mays LH145",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 274,
+  "Genome": "Zea mays NKH8431",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 275,
+  "Genome": "Zea mays PH207",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 276,
+  "Genome": "Zea mays PHB47",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 277,
+  "Genome": "Zea mays PHB47",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 278,
+  "Genome": "Zea mays PHJ40",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 279,
+  "Genome": "Zea mays PHJ40",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 280,
+  "Genome": "Zea mays RefGen",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 281,
+  "Genome": "Zea mays Zm-B73-REFERENCE-NAM-5.0.55",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 282,
+  "Genome": "Musa acuminata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 283,
+  "Genome": "Cinnamomum kanehirae",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 284,
+  "Genome": "Amborella trichopoda",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 285,
+  "Genome": "Nymphaea colorata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 286,
+  "Genome": "Thuja plicata",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 287,
+  "Genome": "Ceratopteris richardii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 288,
+  "Genome": "Selaginella moellendorffii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 289,
+  "Genome": "Physcomitrium patens",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 290,
+  "Genome": "Ceratodon purpureus GG1",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 291,
+  "Genome": "Ceratodon purpureus R40",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 292,
+  "Genome": "Sphagnum fallax",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 293,
+  "Genome": "Sphagnum magellanicum",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 294,
+  "Genome": "Marchantia polymorpha",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 295,
+  "Genome": "Chara braunii",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/chara_braunii\/pep\/Chara_braunii.Cbr_1.0.pep.all.fa.gz",
+  "File name": "Chara_braunii.Cbr_1.0.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Chara_braunii.Cbr_1.0.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 296,
+  "Genome": "Chlamydomonas reinhardtii",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 297,
+  "Genome": "Chlamydomonas reinhardtii CC-4532",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 298,
+  "Genome": "Dunaliella salina",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 299,
+  "Genome": "Volvox carteri",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 300,
+  "Genome": "Coccomyxa subellipsoidea C-169",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 301,
+  "Genome": "Ostreococcus lucimarinus",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 302,
+  "Genome": "Micromonas pusilla CCMP1545",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 303,
+  "Genome": "Micromonas sp. RCC299",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 304,
+  "Genome": "Chromochloris zofingiensis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 305,
+  "Genome": "Porphyra umbilicalis",
+  "Source": "Phytozome"
+ },
+ {
+  "No.": 306,
+  "Genome": "Cyanidioschyzon merolae",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/cyanidioschyzon_merolae\/pep\/Cyanidioschyzon_merolae.ASM9120v1.pep.all.fa.gz",
+  "File name": "Cyanidioschyzon_merolae.ASM9120v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Cyanidioschyzon_merolae.ASM9120v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 307,
+  "Genome": "Galdieria sulphuraria",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/galdieria_sulphuraria\/pep\/Galdieria_sulphuraria.ASM34128v1.pep.all.fa.gz",
+  "File name": "Galdieria_sulphuraria.ASM34128v1.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Galdieria_sulphuraria.ASM34128v1.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ },
+ {
+  "No.": 308,
+  "Genome": "Chondrus crispus",
+  "Source": "EnsemblPlants",
+  "Download URL": "curl -O https:\/\/ftp.ebi.ac.uk\/ensemblgenomes\/pub\/release-59\/plants\/fasta\/chondrus_crispus\/pep\/Chondrus_crispus.ASM35022v2.pep.all.fa",
+  "File name": "Chondrus_crispus.ASM35022v2.pep.all.fa",
+  "ㅇㅇ": "cp \/home\/aksrl08940\/ProteinSetFasta\/Chondrus_crispus.ASM35022v2.pep.all.fa \"\/mnt\/c\/Users\/admin\/Desktop\/김만기\/논문\/PGTFDB 논문\/TFdata3\/\""
+ }
+]
+}
