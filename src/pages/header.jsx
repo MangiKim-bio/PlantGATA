@@ -1,7 +1,35 @@
-import { Link } from "react-router-dom";
-import { TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { useNavigate } from "react-router-dom";
 
 export default function HeaderTabsList() {
+  const navigate = useNavigate();
+
+  // 버튼 공통 스타일 (하얀색 배경, 검은 텍스트)
+  const buttonStyle = {
+    backgroundColor: "#ffffff", // 버튼 배경 흰색
+    color: "#000000",           // 글자 검은색
+    border: "1px solid #d1d5db", // 연한 회색 테두리
+    outline: "none",
+    appearance: "none",
+    textDecoration: "none",
+    padding: "0.5rem 1rem",
+    borderRadius: "0.375rem",
+    fontSize: "0.875rem",
+    fontWeight: 500,
+    cursor: "pointer",
+    transition: "background-color 0.2s, transform 0.1s",
+  };
+
+  // hover 효과: 살짝 회색 배경으로
+  const handleHover = (e) => {
+    e.target.style.backgroundColor = "#f3f4f6"; // 연한 회색
+    e.target.style.transform = "scale(1.03)";    // 살짝 확대
+  };
+
+  const handleLeave = (e) => {
+    e.target.style.backgroundColor = "#ffffff"; // 원래 흰색
+    e.target.style.transform = "scale(1)";
+  };
+
   return (
     <header
       style={{
@@ -23,94 +51,43 @@ export default function HeaderTabsList() {
         Plant GATA Transcription Factor Database
       </h1>
 
-      {/* 탭 메뉴 */}
-      <div className="mt-6 flex justify-center">
-        <TabsList className="flex gap-6 flex-wrap">
+      {/* 버튼 메뉴 */}
+      <div className="mt-6 flex justify-center gap-4">
+        <button
+          style={buttonStyle}
+          onClick={() => navigate("/")}
+          onMouseEnter={handleHover}
+          onMouseLeave={handleLeave}
+        >
+          Home
+        </button>
 
-          {/* Home */}
-          <TabsTrigger value="intro" asChild>
-            <Link
-              to="/"
-              title="Home 페이지로 이동"
-              className="block px-4 py-2 rounded-md text-sm font-medium text-indigo-600 hover:bg-indigo-100 transition"
-            >
-              Home
-            </Link>
-          </TabsTrigger>
+        <button
+          style={buttonStyle}
+          onClick={() => navigate("/genome")}
+          onMouseEnter={handleHover}
+          onMouseLeave={handleLeave}
+        >
+          Plant GATA TFs
+        </button>
 
-          {/* Plant GATA TFs */}
-          <TabsTrigger value="species" className="relative group">
-            <Link
-              to="/genome"
-              title="Genome List Browser"
-              className="block px-4 py-2 rounded-md text-sm font-medium text-indigo-600 hover:bg-indigo-100 transition"
-            >
-              Plant GATA TFs
-            </Link>
-            <div className="absolute left-0 mt-2 w-72 bg-white border rounded-md shadow-lg
-                            opacity-0 group-hover:opacity-100
-                            pointer-events-none group-hover:pointer-events-auto
-                            transition z-50">
-              <Link
-                to="/genome"
-                className="block px-4 py-2 text-sm hover:bg-indigo-50"
-              >
-                Genome List Browser
-              </Link>
-              <Link
-                to="/genome/comparison"
-                className="block px-4 py-2 text-sm hover:bg-indigo-50"
-              >
-                GATA Comparison Browser
-              </Link>
-            </div>
-          </TabsTrigger>
+        <button
+          style={buttonStyle}
+          onClick={() => navigate("/known-gata")}
+          onMouseEnter={handleHover}
+          onMouseLeave={handleLeave}
+        >
+          Known GATA TFs
+        </button>
 
-          {/* Known GATA TFs */}
-          <TabsTrigger value="search" className="relative group">
-            <Link
-              to="/known-gata"
-              className="block px-4 py-2 rounded-md text-sm font-medium text-indigo-600 hover:bg-indigo-100 transition"
-            >
-              Known GATA TFs
-            </Link>
-            <div className="absolute left-0 mt-2 w-72 bg-white border rounded-md shadow-lg
-                            opacity-0 group-hover:opacity-100
-                            pointer-events-none group-hover:pointer-events-auto
-                            transition z-50">
-              <Link
-                to="/known-gata/biological-function"
-                className="block px-4 py-2 text-sm hover:bg-indigo-50"
-              >
-                Biological Function Resource Browser
-              </Link>
-              <Link
-                to="/known-gata/well-curated"
-                className="block px-4 py-2 text-sm hover:bg-indigo-50"
-              >
-                Well-curated Resource Browser
-              </Link>
-              <Link
-                to="/known-gata/genome-wide"
-                className="block px-4 py-2 text-sm hover:bg-indigo-50"
-              >
-                Genome-wide Identification Resource Browser
-              </Link>
-            </div>
-          </TabsTrigger>
-
-          {/* Contact */}
-          <TabsTrigger value="contact" asChild>
-            <Link
-              to="/contact"
-              title="Contact 페이지로 이동"
-              className="block px-4 py-2 rounded-md text-sm font-medium text-indigo-600 hover:bg-indigo-100 transition"
-            >
-              Contact
-            </Link>
-          </TabsTrigger>
-
-        </TabsList>
+        <button
+          style={buttonStyle}
+          onClick={() => navigate("/contact")}
+          onMouseEnter={handleHover}
+          onMouseLeave={handleLeave}
+        >
+          Contact
+        </button>
       </div>
     </header>
   );

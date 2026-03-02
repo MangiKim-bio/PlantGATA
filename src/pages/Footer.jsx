@@ -6,7 +6,7 @@ export default function Footer() {
     >
       <div className="max-w-7xl mx-auto px-4 text-center leading-relaxed">
         <p><b><i>©2026–Present PlantGATA</i></b></p>
-        <p><b><i>Last Updated: 2026-01-10</i></b></p>
+        <p><b><i>Last Updated: 2026-03-02</i></b></p>
       </div>
     </footer>
   );

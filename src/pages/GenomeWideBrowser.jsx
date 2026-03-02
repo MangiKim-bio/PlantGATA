@@ -10,7 +10,6 @@ export default function GenomeWideBrowser() {
   return (
     <div
       style={{
-        padding: "24px",
         backgroundColor: "#ffffff",
         color: "#000000",
         minHeight: "100vh",

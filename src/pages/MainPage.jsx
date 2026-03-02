@@ -88,21 +88,47 @@ export default function MainPage() {
           {/* Right Column: Recent Genome Releases */}
           <Card className="h-full bg-green-50 border-green-400">
             <CardContent className="py-4 h-full flex flex-col justify-center">
-              <i><h2 className="text-xl font-semibold mb-4 text-center">Recent Genome Releases</h2></i>
+              <i>
+                <h2 className="text-xl font-semibold mb-4 text-center">Recent Genome Releases</h2>
+              </i>
               <div className="overflow-x-auto flex-grow flex items-center justify-center">
-                <table className="min-w-full table-auto border border-gray-300 text-sm h-full">
+                <table
+                  className="min-w-full table-auto border border-gray-300 text-sm h-full"
+                  style={{
+                    backgroundColor: "#f0fff4", // Tailwind green-50
+                    borderCollapse: "collapse",
+                    WebkitAppearance: "none", // Chrome OS/브라우저 기본 스타일 무시
+                    MozAppearance: "none",
+                    appearance: "none",
+                  }}
+                >
                   <thead>
-                    <tr className="bg-green-200 text-black">
-                      <th className="px-3 py-2 border border-gray-300">Genome</th>
-                      <th className="px-3 py-2 border border-gray-300">Release Date</th>
+                    <tr
+                      style={{
+                        backgroundColor: "#bbf7d0", // Tailwind green-200
+                        color: "#000000",
+                      }}
+                    >
+                      <th
+                        className="px-3 py-2 border border-gray-300"
+                        style={{ backgroundColor: "#bbf7d0", color: "#000000" }}
+                      >
+                        Genome
+                      </th>
+                      <th
+                        className="px-3 py-2 border border-gray-300"
+                        style={{ backgroundColor: "#bbf7d0", color: "#000000" }}
+                      >
+                        Release Date
+                      </th>
                     </tr>
                   </thead>
-                  <tbody className="h-full">
-                    <tr className="bg-green-50 text-black h-full">
+                  <tbody>
+                    <tr style={{ backgroundColor: "#f0fff4" }}>
                       <td
                         className="px-3 py-2 border border-gray-300 text-center italic font-medium"
                         colSpan={2}
-                        style={{ verticalAlign: "middle", height: "100%" }}
+                        style={{ verticalAlign: "middle", height: "100%", backgroundColor: "#f0fff4", color: "#000000" }}
                       >
                         No recent genome updates available.
                       </td>
